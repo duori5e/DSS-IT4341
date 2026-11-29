@@ -3,10 +3,12 @@ import re
 import sys
 import pandas as pd
 from sqlalchemy import inspect
+from sqlalchemy.dialects.postgresql import insert
 
 sys.path.append(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 from database.connection import engine
+from database.models import LecturerCourse
 
 DATA_DIR = os.path.join(os.path.dirname(os.path.dirname(__file__)), "data")
 
@@ -21,6 +23,46 @@ def clean_lecturer_id(series: pd.Series) -> pd.Series:
 
 def clean_str(series: pd.Series) -> pd.Series:
     return series.astype(str).str.strip()
+
+def seed_lecturer_courses(valid_lecturers, valid_courses):
+    df_lc = pd.read_excel(os.path.join(DATA_DIR, "lecturer_course.xlsx"))
+    df_lc["Lecturer_ID"] = clean_lecturer_id(df_lc["Lecturer_ID"])
+    df_lc["Course_Id"] = clean_str(df_lc["Course_Id"])
+    keys = ["Lecturer_ID", "Course_Id"]
+    has_roles = "Role" in df_lc.columns
+    if has_roles:
+        df_lc["Role"] = df_lc["Role"].astype("string").str.strip().replace("", pd.NA)
+        df_lc["Role"] = df_lc.groupby(keys)["Role"].transform("first")
+
+    df_lc = df_lc.drop_duplicates(subset=keys).rename(columns={
+        "Lecturer_ID": "lecturer_id",
+        "Course_Id": "course_id",
+        "Teaching_Count": "teaching_count",
+        "Role": "role",
+    })
+    df_lc = df_lc[df_lc["lecturer_id"].isin(valid_lecturers) & df_lc["course_id"].isin(valid_courses)].copy()
+    df_lc["teaching_count"] = pd.to_numeric(df_lc["teaching_count"], errors="coerce").fillna(0).astype(int)
+    columns = ["lecturer_id", "course_id", "teaching_count"]
+
+    table = LecturerCourse.__table__
+    statement = insert(table)
+    key_columns = [table.c.lecturer_id, table.c.course_id]
+    if has_roles:
+        columns.append("role")
+        roles = df_lc["role"]
+        df_lc["role"] = roles.astype(object).where(roles.notna(), None)
+        statement = statement.on_conflict_do_update(
+            index_elements=key_columns,
+            set_={"role": statement.excluded.role},
+            where=table.c.role.is_distinct_from(statement.excluded.role),
+        )
+    else:
+        statement = statement.on_conflict_do_nothing(index_elements=key_columns)
+
+    records = df_lc[columns].to_dict("records")
+    if records:
+        with engine.begin() as connection:
+            connection.execute(statement, records)
 
 def seed_database():
     print("Đang kiểm tra trạng thái schema trong PostgreSQL...")
@@ -115,23 +157,7 @@ def seed_database():
 
     # 4. Nạp Lecturer_Courses
     print("4/5: Đang nạp bảng Lecturer_Courses...")
-    df_lc = pd.read_excel(os.path.join(DATA_DIR, "lecturer_course.xlsx"))
-    df_lc["Lecturer_ID"] = clean_lecturer_id(df_lc["Lecturer_ID"])
-    df_lc["Course_Id"] = clean_str(df_lc["Course_Id"])
-    df_lc.drop_duplicates(subset=["Lecturer_ID", "Course_Id"], inplace=True)
-    df_lc.rename(columns={
-        "Lecturer_ID": "lecturer_id",
-        "Course_Id": "course_id",
-        "Teaching_Count": "teaching_count",
-    }, inplace=True)
-    df_lc["teaching_count"] = pd.to_numeric(df_lc.get("teaching_count", 0), errors="coerce").fillna(0).astype(int)
-    df_lc = df_lc[df_lc["lecturer_id"].isin(valid_lecturers) & df_lc["course_id"].isin(valid_courses)]
-
-    existing_lc = pd.read_sql("SELECT lecturer_id, course_id FROM lecturer_courses", engine)
-    if not existing_lc.empty:
-        df_lc = df_lc.merge(existing_lc, on=["lecturer_id", "course_id"], how="left", indicator=True)
-        df_lc = df_lc[df_lc["_merge"] == "left_only"].drop(columns=["_merge"])
-    df_lc.to_sql("lecturer_courses", con=engine, if_exists="append", index=False)
+    seed_lecturer_courses(valid_lecturers, valid_courses)
 
     # 5. Nạp Class_Lectures
     print("5/5: Đang nạp bảng Class_Lectures...")

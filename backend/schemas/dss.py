@@ -1,10 +1,10 @@
 from pydantic import BaseModel
 from typing import List, Optional
 
-# Thêm class này để định nghĩa chi tiết giảng viên
 class EligibleLecturer(BaseModel):
     lecturer_id: str
     teaching_count: int
+    role: Optional[str] = None
 
 class ClassInputDSS(BaseModel):
     class_id: str

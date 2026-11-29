@@ -51,6 +51,7 @@ class LecturerCourse(Base):
     lecturer_id = Column(String, ForeignKey("lecturers.lecturer_id", ondelete="CASCADE"), primary_key=True)
     course_id = Column(String, ForeignKey("courses.course_id", ondelete="CASCADE"), primary_key=True)
     teaching_count = Column(Integer, default=0)
+    role = Column(String, nullable=True)
 
 
 class ClassLecture(Base):

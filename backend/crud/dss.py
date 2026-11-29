@@ -9,10 +9,10 @@ def get_dss_inputs(db: Session):
     for lc in lecturer_courses:
         if lc.course_id not in course_to_lecturers:
             course_to_lecturers[lc.course_id] = []
-        # Lưu cả ID và số lần dạy thay vì chỉ lưu ID
         course_to_lecturers[lc.course_id].append({
             "lecturer_id": lc.lecturer_id,
-            "teaching_count": lc.teaching_count
+            "teaching_count": lc.teaching_count,
+            "role": lc.role,
         })
         
     result = []
