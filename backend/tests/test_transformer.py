@@ -1,7 +1,7 @@
 import pandas as pd
 import pytest
 
-from preprocessing.transformer import transform_schedule
+from preprocessing.classes.transformer import transform_schedule
 
 
 def make_schedule():

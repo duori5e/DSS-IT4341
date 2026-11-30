@@ -3,7 +3,7 @@ from pathlib import Path
 import pandas as pd
 
 BASE_DIR = Path(__file__).resolve().parents[1]
-INPUT_FILE = BASE_DIR / "data" / "20261_fix.xlsx"
+INPUT_FILE = BASE_DIR / "data" / "20261.xlsx"
 
 df = pd.read_excel(INPUT_FILE, sheet_name="Sheet1")
 

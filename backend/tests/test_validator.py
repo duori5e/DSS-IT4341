@@ -1,6 +1,6 @@
 import pandas as pd
 
-from preprocessing.validator import validate_schedule
+from preprocessing.classes.validator import validate_schedule
 
 
 def make_valid_schedule():

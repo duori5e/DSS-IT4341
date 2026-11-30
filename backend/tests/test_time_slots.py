@@ -2,12 +2,12 @@ import pytest
 
 import pandas as pd
 
-from preprocessing.config import TIME_SLOT_PERIODS
+from preprocessing.classes.config import TIME_SLOT_PERIODS
 
 
 def test_all_time_slots_are_mapped():
     df = pd.read_excel(
-        "data/20261_fix.xlsx",
+        "data/20261.xlsx",
         sheet_name="Sheet1",
     )
 

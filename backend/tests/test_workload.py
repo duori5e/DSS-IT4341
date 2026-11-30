@@ -1,7 +1,7 @@
 import pandas as pd
 import pytest
 
-from preprocessing.workload import (
+from preprocessing.classes.workload import (
     map_session_periods,
     calculate_class_workload,
     get_class_size_coefficient,

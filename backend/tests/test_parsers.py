@@ -1,6 +1,6 @@
 import pytest
 
-from preprocessing.parsers import (
+from preprocessing.classes.parsers import (
     parse_day,
     parse_time,
     parse_weeks,

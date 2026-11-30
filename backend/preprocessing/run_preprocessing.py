@@ -1,9 +1,9 @@
-from preprocessing.config import DATA_DIR
-from preprocessing.loader import load_schedule
-from preprocessing.cleaner import clean_schedule
-from preprocessing.parsers import parse_schedule
-from preprocessing.validator import validate_schedule
-from preprocessing.transformer import transform_schedule
+from preprocessing.classes.config import OUTPUT_DIR
+from preprocessing.classes.loader import load_schedule
+from preprocessing.classes.cleaner import clean_schedule
+from preprocessing.classes.parsers import parse_schedule
+from preprocessing.classes.validator import validate_schedule
+from preprocessing.classes.transformer import transform_schedule
 
 
 def main():
@@ -33,8 +33,8 @@ def main():
     sessions_df = result["sessions"]
 
     # 6. Export CSV
-    classes_path = DATA_DIR / "classes.csv"
-    sessions_path = DATA_DIR / "sessions.csv"
+    classes_path = OUTPUT_DIR / "classes.csv"
+    sessions_path = OUTPUT_DIR / "sessions.csv"
 
     classes_df.to_csv(
         classes_path,
@@ -57,6 +57,10 @@ def main():
 
     print("\nSession dataset:")
     print(sessions_df.head())
+
+    from preprocessing.lecturer.run import run_lecturer_preprocessing
+
+    run_lecturer_preprocessing()
 
 
 if __name__ == "__main__":
