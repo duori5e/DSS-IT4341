@@ -146,6 +146,7 @@ def transform_schedule(df: pd.DataFrame) -> dict[str, pd.DataFrame]:
         Registered_Count
         Max
         Weekly_Periods
+        Semester_Periods
         Class_Size_Coefficient
         Teaching_Load
 
@@ -191,13 +192,11 @@ def transform_schedule(df: pd.DataFrame) -> dict[str, pd.DataFrame]:
     # 5. Calculate workload for each class
     workload = calculate_class_workload(sessions)
 
-    # 6. Merge metadata and workload
-    workload = calculate_class_workload(sessions)
-
     # Max đã có trong classes, không cần merge lại
     workload_columns = [
         "Class_Id",
         "Weekly_Periods",
+        "Semester_Periods",
         "Class_Size_Coefficient",
         "Teaching_Load",
     ]
@@ -218,6 +217,7 @@ def transform_schedule(df: pd.DataFrame) -> dict[str, pd.DataFrame]:
         CLASS_METADATA_COLUMNS
         + [
             "Weekly_Periods",
+            "Semester_Periods",
             "Class_Size_Coefficient",
             "Teaching_Load",
         ]

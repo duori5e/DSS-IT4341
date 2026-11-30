@@ -57,15 +57,16 @@ def get_class_size_coefficient(max_students: int) -> float:
 
 def calculate_class_workload(df: pd.DataFrame) -> pd.DataFrame:
     """
-    Calculate teaching workload for each class.
+    Calculate total teaching workload for each class over the semester.
 
     Required columns:
-        Class_Id, Max, Session_Periods
+        Class_Id, Max, Session_Periods, Weeks_List
 
     Returns one row per Class_Id with:
         Class_Id
         Max
         Weekly_Periods
+        Semester_Periods
         Class_Size_Coefficient
         Teaching_Load
     """
@@ -73,6 +74,7 @@ def calculate_class_workload(df: pd.DataFrame) -> pd.DataFrame:
         "Class_Id",
         "Max",
         "Session_Periods",
+        "Weeks_List",
     ]
 
     missing_columns = [col for col in required_columns if col not in df.columns]
@@ -86,30 +88,51 @@ def calculate_class_workload(df: pd.DataFrame) -> pd.DataFrame:
     if df[required_columns].isna().any().any():
         raise ValueError("Missing values found in workload input columns.")
 
-    # Max must be consistent across sessions of the same class
-    max_counts = df.groupby("Class_Id")["Max"].nunique()
+    # Validate week lists and calculate the number of teaching weeks per session.
+    for index, weeks in df["Weeks_List"].items():
+        if not isinstance(weeks, list) or not weeks:
+            raise ValueError(
+                f"Invalid Weeks_List at row {index}: expected a non-empty list."
+            )
 
+        if any(
+            not isinstance(week, int) or isinstance(week, bool) or week < 1
+            for week in weeks
+        ):
+            raise ValueError(f"Invalid week numbers at row {index}: {weeks!r}")
+
+        if len(weeks) != len(set(weeks)):
+            raise ValueError(f"Duplicate weeks at row {index}: {weeks!r}")
+
+    # Max must be consistent across sessions of the same class.
+    max_counts = df.groupby("Class_Id")["Max"].nunique()
     inconsistent_classes = max_counts[max_counts > 1].index.tolist()
 
     if inconsistent_classes:
-        raise ValueError(
-            "Inconsistent Max values for classes: " f"{inconsistent_classes}"
-        )
+        raise ValueError(f"Inconsistent Max values for classes: {inconsistent_classes}")
 
-    # Aggregate session periods into class-level weekly periods
-    class_workload = df.groupby("Class_Id", as_index=False).agg(
-        Max=("Max", "first"),
-        Weekly_Periods=("Session_Periods", "sum"),
+    # Calculate total periods for each session over the semester.
+    session_data = df.copy()
+    session_data["_Semester_Periods"] = (
+        session_data["Session_Periods"] * session_data["Weeks_List"].str.len()
     )
 
-    # Determine class size coefficient
+    # Aggregate at class level.
+    class_workload = session_data.groupby(
+        "Class_Id",
+        as_index=False,
+    ).agg(
+        Max=("Max", "first"),
+        Weekly_Periods=("Session_Periods", "sum"),
+        Semester_Periods=("_Semester_Periods", "sum"),
+    )
+
     class_workload["Class_Size_Coefficient"] = class_workload["Max"].apply(
         get_class_size_coefficient
     )
 
-    # Calculate weighted teaching workload
     class_workload["Teaching_Load"] = (
-        class_workload["Weekly_Periods"] * class_workload["Class_Size_Coefficient"]
+        class_workload["Semester_Periods"] * class_workload["Class_Size_Coefficient"]
     )
 
     return class_workload

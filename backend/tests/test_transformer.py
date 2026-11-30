@@ -82,8 +82,9 @@ def test_transform_schedule():
     c001 = classes[classes["Class_Id"] == "C001"].iloc[0]
 
     assert c001["Weekly_Periods"] == 9
+    assert c001["Semester_Periods"] == 72
     assert c001["Class_Size_Coefficient"] == 1.0
-    assert c001["Teaching_Load"] == pytest.approx(9.0)
+    assert c001["Teaching_Load"] == pytest.approx(72.0)
 
 
 def test_session_periods_are_mapped():
