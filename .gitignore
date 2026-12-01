@@ -18,3 +18,7 @@ Miniconda*
 .vscode/
 .idea/
 .DS_Store
+
+# Các file output scripts dùng để chạy thử nghiệm
+output/
+outputs/

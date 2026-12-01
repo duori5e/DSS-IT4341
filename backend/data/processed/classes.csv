@@ -1,0 +1,414 @@
+﻿Class_Id,Term,Course_Id,Notes,Class_Type,Status,Registered_Count,Max,Weekly_Periods,Semester_Periods,Class_Size_Coefficient,Teaching_Load
+171595,20261,IT1108,Nhập môn lập trình,LT+BT,Đăng ký,41,40,3,51,1.0,51.0
+171980,20261,IT1108,Nhập môn lập trình,LT+BT,Đăng ký,193,200,3,45,1.5,67.5
+171988,20261,IT1108,Nhập môn lập trình,LT+BT,Đăng ký,193,200,3,45,1.5,67.5
+171995,20261,IT1108,Nhập môn lập trình,LT+BT,Đăng ký,208,200,3,45,1.5,67.5
+767967,20261,IT1108,Nhập môn lập trình,TN,Đăng ký,40,38,6,30,1.0,30.0
+767969,20261,IT1108,Nhập môn lập trình,TN,Đăng ký,26,38,6,30,1.0,30.0
+767970,20261,IT1108,Nhập môn lập trình,TN,Đăng ký,40,38,6,30,1.0,30.0
+767971,20261,IT1108,Nhập môn lập trình,TN,Đăng ký,41,38,6,30,1.0,30.0
+767972,20261,IT1108,Nhập môn lập trình,TN,Đăng ký,40,38,6,30,1.0,30.0
+767973,20261,IT1108,Nhập môn lập trình,TN,Đăng ký,37,38,6,30,1.0,30.0
+767974,20261,IT1108,Nhập môn lập trình,TN,Đăng ký,40,38,6,30,1.0,30.0
+767975,20261,IT1108,Nhập môn lập trình,TN,Đăng ký,40,38,6,30,1.0,30.0
+767976,20261,IT1108,Nhập môn lập trình,TN,Đăng ký,40,38,6,30,1.0,30.0
+767977,20261,IT1108,Nhập môn lập trình,TN,Đăng ký,24,38,6,30,1.0,30.0
+767978,20261,IT1108,Nhập môn lập trình,TN,Đăng ký,40,38,6,30,1.0,30.0
+767979,20261,IT1108,Nhập môn lập trình,TN,Đăng ký,40,38,6,30,1.0,30.0
+767980,20261,IT1108,Nhập môn lập trình,TN,Đăng ký,39,38,6,30,1.0,30.0
+767981,20261,IT1108,Nhập môn lập trình,TN,Đăng ký,28,38,6,30,1.0,30.0
+767982,20261,IT1108,Nhập môn lập trình,TN,Đăng ký,40,38,6,30,1.0,30.0
+767983,20261,IT1108,Nhập môn lập trình,TN,Đăng ký,40,38,6,30,1.0,30.0
+767984,20261,IT1108,Nhập môn lập trình,TN,Đăng ký,40,38,6,30,1.0,30.0
+172630,20261,IT1130,Tin học đại cương,LT+BT,Điều chỉnh ĐK,199,200,2,16,1.5,24.0
+172631,20261,IT1130,Tin học đại cương,LT+BT,Điều chỉnh ĐK,174,200,2,16,1.5,24.0
+767991,20261,IT1130,Tin học đại cương,TN,Điều chỉnh ĐK,35,37,6,30,1.0,30.0
+767992,20261,IT1130,Tin học đại cương,TN,Điều chỉnh ĐK,37,37,6,30,1.0,30.0
+767993,20261,IT1130,Tin học đại cương,TN,Điều chỉnh ĐK,37,37,6,30,1.0,30.0
+767994,20261,IT1130,Tin học đại cương,TN,Điều chỉnh ĐK,36,37,6,30,1.0,30.0
+767996,20261,IT1130,Tin học đại cương,TN,Điều chỉnh ĐK,37,37,6,30,1.0,30.0
+767997,20261,IT1130,Tin học đại cương,TN,Điều chỉnh ĐK,37,37,6,30,1.0,30.0
+767998,20261,IT1130,Tin học đại cương,TN,Điều chỉnh ĐK,35,37,6,30,1.0,30.0
+767999,20261,IT1130,Tin học đại cương,TN,Điều chỉnh ĐK,38,37,6,30,1.0,30.0
+768000,20261,IT1130,Tin học đại cương,TN,Điều chỉnh ĐK,36,37,6,30,1.0,30.0
+768001,20261,IT1130,Tin học đại cương,TN,Điều chỉnh ĐK,38,37,6,30,1.0,30.0
+175000,20261,IT1140,Tin học đại cương,LT+BT,Điều chỉnh ĐK,265,265,4,64,1.5,96.0
+175001,20261,IT1140,Tin học đại cương,LT+BT,Điều chỉnh ĐK,264,265,4,64,1.5,96.0
+175002,20261,IT1140,Tin học đại cương,LT+BT,Điều chỉnh ĐK,262,265,4,64,1.5,96.0
+175003,20261,IT1140,Tin học đại cương,LT+BT,Điều chỉnh ĐK,265,265,4,64,1.5,96.0
+175004,20261,IT1140,Tin học đại cương,LT+BT,Điều chỉnh ĐK,263,265,4,64,1.5,96.0
+175005,20261,IT1140,Tin học đại cương,LT+BT,Điều chỉnh ĐK,264,265,4,64,1.5,96.0
+175006,20261,IT1140,Tin học đại cương,LT+BT,Điều chỉnh ĐK,265,265,4,64,1.5,96.0
+175007,20261,IT1140,Tin học đại cương,LT+BT,Điều chỉnh ĐK,258,265,4,64,1.5,96.0
+175008,20261,IT1140,Tin học đại cương,LT+BT,Điều chỉnh ĐK,264,265,4,64,1.5,96.0
+175009,20261,IT1140,Tin học đại cương,LT+BT,Điều chỉnh ĐK,262,265,4,64,1.5,96.0
+175010,20261,IT1140,Tin học đại cương,LT+BT,Điều chỉnh ĐK,265,265,4,64,1.5,96.0
+175011,20261,IT1140,Tin học đại cương,LT+BT,Điều chỉnh ĐK,264,265,4,64,1.5,96.0
+175012,20261,IT1140,Tin học đại cương,LT+BT,Điều chỉnh ĐK,265,265,4,64,1.5,96.0
+768002,20261,IT1140,Tin học đại cương,TN,Điều chỉnh ĐK,37,37,3,15,1.0,15.0
+768003,20261,IT1140,Tin học đại cương,TN,Điều chỉnh ĐK,38,37,3,15,1.0,15.0
+768004,20261,IT1140,Tin học đại cương,TN,Điều chỉnh ĐK,37,37,3,15,1.0,15.0
+768005,20261,IT1140,Tin học đại cương,TN,Điều chỉnh ĐK,37,37,3,15,1.0,15.0
+768006,20261,IT1140,Tin học đại cương,TN,Điều chỉnh ĐK,37,37,3,15,1.0,15.0
+768007,20261,IT1140,Tin học đại cương,TN,Điều chỉnh ĐK,39,37,3,15,1.0,15.0
+768008,20261,IT1140,Tin học đại cương,TN,Điều chỉnh ĐK,38,37,3,15,1.0,15.0
+768009,20261,IT1140,Tin học đại cương,TN,Điều chỉnh ĐK,37,37,3,15,1.0,15.0
+768010,20261,IT1140,Tin học đại cương,TN,Điều chỉnh ĐK,37,37,3,15,1.0,15.0
+768011,20261,IT1140,Tin học đại cương,TN,Điều chỉnh ĐK,38,37,3,15,1.0,15.0
+768012,20261,IT1140,Tin học đại cương,TN,Điều chỉnh ĐK,37,37,3,15,1.0,15.0
+768013,20261,IT1140,Tin học đại cương,TN,Điều chỉnh ĐK,38,37,3,15,1.0,15.0
+768014,20261,IT1140,Tin học đại cương,TN,Điều chỉnh ĐK,37,37,3,15,1.0,15.0
+768015,20261,IT1140,Tin học đại cương,TN,Điều chỉnh ĐK,37,37,3,15,1.0,15.0
+768016,20261,IT1140,Tin học đại cương,TN,Điều chỉnh ĐK,37,37,3,15,1.0,15.0
+768017,20261,IT1140,Tin học đại cương,TN,Điều chỉnh ĐK,37,37,3,15,1.0,15.0
+768018,20261,IT1140,Tin học đại cương,TN,Điều chỉnh ĐK,37,37,3,15,1.0,15.0
+768019,20261,IT1140,Tin học đại cương,TN,Điều chỉnh ĐK,37,37,3,15,1.0,15.0
+768020,20261,IT1140,Tin học đại cương,TN,Điều chỉnh ĐK,37,37,3,15,1.0,15.0
+768021,20261,IT1140,Tin học đại cương,TN,Điều chỉnh ĐK,37,37,3,15,1.0,15.0
+768022,20261,IT1140,Tin học đại cương,TN,Điều chỉnh ĐK,37,37,3,15,1.0,15.0
+768023,20261,IT1140,Tin học đại cương,TN,Điều chỉnh ĐK,37,37,3,15,1.0,15.0
+768024,20261,IT1140,Tin học đại cương,TN,Điều chỉnh ĐK,36,37,3,15,1.0,15.0
+768025,20261,IT1140,Tin học đại cương,TN,Điều chỉnh ĐK,37,37,3,15,1.0,15.0
+768026,20261,IT1140,Tin học đại cương,TN,Điều chỉnh ĐK,37,37,3,15,1.0,15.0
+768027,20261,IT1140,Tin học đại cương,TN,Điều chỉnh ĐK,37,37,3,15,1.0,15.0
+768028,20261,IT1140,Tin học đại cương,TN,Điều chỉnh ĐK,37,37,3,15,1.0,15.0
+768029,20261,IT1140,Tin học đại cương,TN,Điều chỉnh ĐK,37,37,3,15,1.0,15.0
+768030,20261,IT1140,Tin học đại cương,TN,Điều chỉnh ĐK,37,37,3,15,1.0,15.0
+768031,20261,IT1140,Tin học đại cương,TN,Điều chỉnh ĐK,37,37,3,15,1.0,15.0
+768032,20261,IT1140,Tin học đại cương,TN,Điều chỉnh ĐK,37,37,3,15,1.0,15.0
+768033,20261,IT1140,Tin học đại cương,TN,Điều chỉnh ĐK,36,37,3,15,1.0,15.0
+768034,20261,IT1140,Tin học đại cương,TN,Điều chỉnh ĐK,36,37,3,15,1.0,15.0
+768035,20261,IT1140,Tin học đại cương,TN,Điều chỉnh ĐK,37,37,3,15,1.0,15.0
+768036,20261,IT1140,Tin học đại cương,TN,Điều chỉnh ĐK,38,37,3,15,1.0,15.0
+768037,20261,IT1140,Tin học đại cương,TN,Điều chỉnh ĐK,37,37,3,15,1.0,15.0
+768038,20261,IT1140,Tin học đại cương,TN,Điều chỉnh ĐK,37,37,3,15,1.0,15.0
+768039,20261,IT1140,Tin học đại cương,TN,Điều chỉnh ĐK,37,37,3,15,1.0,15.0
+768040,20261,IT1140,Tin học đại cương,TN,Điều chỉnh ĐK,37,37,3,15,1.0,15.0
+768041,20261,IT1140,Tin học đại cương,TN,Điều chỉnh ĐK,37,37,3,15,1.0,15.0
+768042,20261,IT1140,Tin học đại cương,TN,Điều chỉnh ĐK,36,37,3,15,1.0,15.0
+768043,20261,IT1140,Tin học đại cương,TN,Điều chỉnh ĐK,37,37,3,15,1.0,15.0
+768044,20261,IT1140,Tin học đại cương,TN,Điều chỉnh ĐK,38,37,3,15,1.0,15.0
+768045,20261,IT1140,Tin học đại cương,TN,Điều chỉnh ĐK,37,37,3,15,1.0,15.0
+768046,20261,IT1140,Tin học đại cương,TN,Điều chỉnh ĐK,36,37,3,15,1.0,15.0
+768047,20261,IT1140,Tin học đại cương,TN,Điều chỉnh ĐK,37,37,3,15,1.0,15.0
+768048,20261,IT1140,Tin học đại cương,TN,Điều chỉnh ĐK,37,37,3,15,1.0,15.0
+768049,20261,IT1140,Tin học đại cương,TN,Điều chỉnh ĐK,37,37,3,15,1.0,15.0
+768050,20261,IT1140,Tin học đại cương,TN,Điều chỉnh ĐK,37,37,3,15,1.0,15.0
+768051,20261,IT1140,Tin học đại cương,TN,Điều chỉnh ĐK,37,37,3,15,1.0,15.0
+768052,20261,IT1140,Tin học đại cương,TN,Điều chỉnh ĐK,37,37,3,15,1.0,15.0
+768053,20261,IT1140,Tin học đại cương,TN,Điều chỉnh ĐK,38,37,3,15,1.0,15.0
+768054,20261,IT1140,Tin học đại cương,TN,Điều chỉnh ĐK,37,37,3,15,1.0,15.0
+768055,20261,IT1140,Tin học đại cương,TN,Điều chỉnh ĐK,37,37,3,15,1.0,15.0
+768056,20261,IT1140,Tin học đại cương,TN,Điều chỉnh ĐK,37,37,3,15,1.0,15.0
+768057,20261,IT1140,Tin học đại cương,TN,Điều chỉnh ĐK,37,37,3,15,1.0,15.0
+768058,20261,IT1140,Tin học đại cương,TN,Điều chỉnh ĐK,37,37,3,15,1.0,15.0
+768059,20261,IT1140,Tin học đại cương,TN,Điều chỉnh ĐK,39,37,3,15,1.0,15.0
+768060,20261,IT1140,Tin học đại cương,TN,Điều chỉnh ĐK,37,37,3,15,1.0,15.0
+768061,20261,IT1140,Tin học đại cương,TN,Điều chỉnh ĐK,37,37,3,15,1.0,15.0
+768062,20261,IT1140,Tin học đại cương,TN,Điều chỉnh ĐK,37,37,3,15,1.0,15.0
+768063,20261,IT1140,Tin học đại cương,TN,Điều chỉnh ĐK,37,37,3,15,1.0,15.0
+768064,20261,IT1140,Tin học đại cương,TN,Điều chỉnh ĐK,36,37,3,15,1.0,15.0
+768065,20261,IT1140,Tin học đại cương,TN,Điều chỉnh ĐK,37,37,3,15,1.0,15.0
+768066,20261,IT1140,Tin học đại cương,TN,Điều chỉnh ĐK,37,37,3,15,1.0,15.0
+768067,20261,IT1140,Tin học đại cương,TN,Điều chỉnh ĐK,37,37,3,15,1.0,15.0
+768068,20261,IT1140,Tin học đại cương,TN,Điều chỉnh ĐK,38,37,3,15,1.0,15.0
+768069,20261,IT1140,Tin học đại cương,TN,Điều chỉnh ĐK,37,37,3,15,1.0,15.0
+768070,20261,IT1140,Tin học đại cương,TN,Điều chỉnh ĐK,37,37,3,15,1.0,15.0
+768071,20261,IT1140,Tin học đại cương,TN,Điều chỉnh ĐK,37,37,3,15,1.0,15.0
+768072,20261,IT1140,Tin học đại cương,TN,Điều chỉnh ĐK,37,37,3,15,1.0,15.0
+768073,20261,IT1140,Tin học đại cương,TN,Điều chỉnh ĐK,37,37,3,15,1.0,15.0
+768074,20261,IT1140,Tin học đại cương,TN,Điều chỉnh ĐK,37,37,3,15,1.0,15.0
+768075,20261,IT1140,Tin học đại cương,TN,Điều chỉnh ĐK,37,37,3,15,1.0,15.0
+768076,20261,IT1140,Tin học đại cương,TN,Điều chỉnh ĐK,37,37,3,15,1.0,15.0
+768077,20261,IT1140,Tin học đại cương,TN,Điều chỉnh ĐK,37,37,3,15,1.0,15.0
+768078,20261,IT1140,Tin học đại cương,TN,Điều chỉnh ĐK,37,37,3,15,1.0,15.0
+768079,20261,IT1140,Tin học đại cương,TN,Điều chỉnh ĐK,37,37,3,15,1.0,15.0
+768080,20261,IT1140,Tin học đại cương,TN,Điều chỉnh ĐK,37,37,3,15,1.0,15.0
+768081,20261,IT1140,Tin học đại cương,TN,Điều chỉnh ĐK,37,37,3,15,1.0,15.0
+768082,20261,IT1140,Tin học đại cương,TN,Điều chỉnh ĐK,37,37,3,15,1.0,15.0
+768083,20261,IT1140,Tin học đại cương,TN,Điều chỉnh ĐK,37,37,3,15,1.0,15.0
+768084,20261,IT1140,Tin học đại cương,TN,Điều chỉnh ĐK,37,37,3,15,1.0,15.0
+768085,20261,IT1140,Tin học đại cương,TN,Điều chỉnh ĐK,39,37,3,15,1.0,15.0
+768086,20261,IT1140,Tin học đại cương,TN,Điều chỉnh ĐK,37,37,3,15,1.0,15.0
+768087,20261,IT1140,Tin học đại cương,TN,Điều chỉnh ĐK,37,37,3,15,1.0,15.0
+768088,20261,IT1140,Tin học đại cương,TN,Điều chỉnh ĐK,37,37,3,15,1.0,15.0
+768089,20261,IT1140,Tin học đại cương,TN,Điều chỉnh ĐK,37,37,3,15,1.0,15.0
+768090,20261,IT1140,Tin học đại cương,TN,Điều chỉnh ĐK,37,37,3,15,1.0,15.0
+768091,20261,IT1140,Tin học đại cương,TN,Điều chỉnh ĐK,37,37,3,15,1.0,15.0
+768092,20261,IT1140,Tin học đại cương,TN,Điều chỉnh ĐK,37,37,3,15,1.0,15.0
+768093,20261,IT1140,Tin học đại cương,TN,Điều chỉnh ĐK,37,37,3,15,1.0,15.0
+171300,20261,IT2000,Nhập môn CNTT và TT,LT+BT,Đăng ký,375,360,2,32,1.5,48.0
+171330,20261,IT2000,Nhập môn CNTT và TT,LT+BT,Đăng ký,210,200,2,32,1.5,48.0
+171981,20261,IT2000,Nhập môn CNTT và TT,LT+BT,Đăng ký,551,600,2,30,1.5,45.0
+768094,20261,IT2000,Nhập môn CNTT và TT,TN,Đăng ký,33,38,6,30,1.0,30.0
+768095,20261,IT2000,Nhập môn CNTT và TT,TN,Đăng ký,38,38,6,30,1.0,30.0
+768096,20261,IT2000,Nhập môn CNTT và TT,TN,Đăng ký,37,38,6,30,1.0,30.0
+768097,20261,IT2000,Nhập môn CNTT và TT,TN,Đăng ký,37,38,6,30,1.0,30.0
+768098,20261,IT2000,Nhập môn CNTT và TT,TN,Đăng ký,38,38,6,30,1.0,30.0
+768099,20261,IT2000,Nhập môn CNTT và TT,TN,Đăng ký,37,38,6,30,1.0,30.0
+768100,20261,IT2000,Nhập môn CNTT và TT,TN,Đăng ký,38,38,6,30,1.0,30.0
+768101,20261,IT2000,Nhập môn CNTT và TT,TN,Đăng ký,37,38,6,30,1.0,30.0
+768102,20261,IT2000,Nhập môn CNTT và TT,TN,Đăng ký,37,38,6,30,1.0,30.0
+768103,20261,IT2000,Nhập môn CNTT và TT,TN,Đăng ký,37,38,6,30,1.0,30.0
+768104,20261,IT2000,Nhập môn CNTT và TT,TN,Đăng ký,37,38,6,30,1.0,30.0
+768105,20261,IT2000,Nhập môn CNTT và TT,TN,Đăng ký,38,38,6,30,1.0,30.0
+768106,20261,IT2000,Nhập môn CNTT và TT,TN,Đăng ký,37,38,6,30,1.0,30.0
+768107,20261,IT2000,Nhập môn CNTT và TT,TN,Đăng ký,38,38,6,30,1.0,30.0
+768108,20261,IT2000,Nhập môn CNTT và TT,TN,Đăng ký,37,38,6,30,1.0,30.0
+768109,20261,IT2000,Nhập môn CNTT và TT,TN,Đăng ký,37,38,6,30,1.0,30.0
+768110,20261,IT2000,Nhập môn CNTT và TT,TN,Đăng ký,38,38,6,30,1.0,30.0
+768111,20261,IT2000,Nhập môn CNTT và TT,TN,Đăng ký,38,38,6,30,1.0,30.0
+768112,20261,IT2000,Nhập môn CNTT và TT,TN,Đăng ký,37,38,6,30,1.0,30.0
+768113,20261,IT2000,Nhập môn CNTT và TT,TN,Đăng ký,38,38,6,30,1.0,30.0
+768114,20261,IT2000,Nhập môn CNTT và TT,TN,Đăng ký,37,38,6,30,1.0,30.0
+768115,20261,IT2000,Nhập môn CNTT và TT,TN,Đăng ký,38,38,6,30,1.0,30.0
+768116,20261,IT2000,Nhập môn CNTT và TT,TN,Đăng ký,38,38,6,30,1.0,30.0
+768117,20261,IT2000,Nhập môn CNTT và TT,TN,Đăng ký,37,38,6,30,1.0,30.0
+768118,20261,IT2000,Nhập môn CNTT và TT,TN,Đăng ký,37,38,6,30,1.0,30.0
+768119,20261,IT2000,Nhập môn CNTT và TT,TN,Đăng ký,38,38,6,30,1.0,30.0
+768120,20261,IT2000,Nhập môn CNTT và TT,TN,Đăng ký,37,38,6,30,1.0,30.0
+768122,20261,IT2000,Nhập môn CNTT và TT,TN,Đăng ký,18,38,6,30,1.0,30.0
+768123,20261,IT2000,Nhập môn CNTT và TT,TN,Đăng ký,38,38,6,30,1.0,30.0
+768124,20261,IT2000,Nhập môn CNTT và TT,TN,Đăng ký,37,38,6,30,1.0,30.0
+768125,20261,IT2000,Nhập môn CNTT và TT,TN,Đăng ký,37,38,6,30,1.0,30.0
+171188,20261,IT2030,Technical Writing and Presentation,LT+BT,Điều chỉnh ĐK,60,65,4,64,1.2,76.8
+171272,20261,IT2030,Technical Writing and Presentation,LT+BT,Điều chỉnh ĐK,59,60,4,64,1.1,70.4
+171273,20261,IT2030,Technical Writing and Presentation,LT+BT,Điều chỉnh ĐK,61,60,4,64,1.1,70.4
+171274,20261,IT2030,Technical Writing and Presentation,LT+BT,Điều chỉnh ĐK,60,60,4,64,1.1,70.4
+171275,20261,IT2030,Technical Writing and Presentation,LT+BT,Điều chỉnh ĐK,60,60,4,64,1.1,70.4
+172896,20261,IT2030,Technical Writing and Presentation,LT+BT,Điều chỉnh ĐK,59,60,4,64,1.1,70.4
+172897,20261,IT2030,Technical Writing and Presentation,LT+BT,Điều chỉnh ĐK,58,60,4,64,1.1,70.4
+172898,20261,IT2030,Technical Writing and Presentation,LT+BT,Điều chỉnh ĐK,57,60,4,64,1.1,70.4
+172899,20261,IT2030,Technical Writing and Presentation,LT+BT,Điều chỉnh ĐK,57,60,4,64,1.1,70.4
+175796,20261,IT2030,Technical Writing and Presentation,LT+BT,Điều chỉnh ĐK,57,60,4,64,1.1,70.4
+176274,20261,IT2030,Technical Writing and Presentation,LT+BT,Điều chỉnh ĐK,55,60,4,64,1.1,70.4
+171278,20261,IT2140,Điện tử cho CNTT lab,BT,Điều chỉnh ĐK,38,37,4,64,1.0,64.0
+171279,20261,IT2140,Điện tử cho CNTT lab,BT,Điều chỉnh ĐK,36,37,4,64,1.0,64.0
+171280,20261,IT2140,Điện tử cho CNTT lab,BT,Điều chỉnh ĐK,30,37,4,64,1.0,64.0
+171281,20261,IT2140,Điện tử cho CNTT lab,BT,Điều chỉnh ĐK,37,37,4,64,1.0,64.0
+171282,20261,IT2140,Điện tử cho CNTT lab,BT,Điều chỉnh ĐK,41,37,4,64,1.0,64.0
+171283,20261,IT2140,Điện tử cho CNTT lab,BT,Điều chỉnh ĐK,39,37,4,64,1.0,64.0
+171284,20261,IT2140,Điện tử cho CNTT lab,BT,Điều chỉnh ĐK,28,37,4,64,1.0,64.0
+171285,20261,IT2140,Điện tử cho CNTT lab,BT,Điều chỉnh ĐK,40,37,4,64,1.0,64.0
+171261,20261,IT3011,Cấu trúc dữ liệu và thuật toán,LT,Đang xếp TKB,0,320,3,33,1.5,49.5
+171262,20261,IT3011,Cấu trúc dữ liệu và thuật toán,BT,Điều chỉnh ĐK,80,80,3,15,1.2,18.0
+171263,20261,IT3011,Cấu trúc dữ liệu và thuật toán,BT,Điều chỉnh ĐK,79,80,3,15,1.2,18.0
+171264,20261,IT3011,Cấu trúc dữ liệu và thuật toán,BT,Điều chỉnh ĐK,80,80,3,15,1.2,18.0
+171265,20261,IT3011,Cấu trúc dữ liệu và thuật toán,BT,Điều chỉnh ĐK,64,80,3,15,1.2,18.0
+173010,20261,IT3011,Cấu trúc dữ liệu và thuật toán,LT,Đang xếp TKB,0,240,3,36,1.5,54.0
+173011,20261,IT3011,Cấu trúc dữ liệu và thuật toán,BT,Điều chỉnh ĐK,81,80,3,15,1.2,18.0
+173012,20261,IT3011,Cấu trúc dữ liệu và thuật toán,BT,Điều chỉnh ĐK,80,80,3,15,1.2,18.0
+173013,20261,IT3011,Cấu trúc dữ liệu và thuật toán,BT,Điều chỉnh ĐK,80,80,3,15,1.2,18.0
+175706,20261,IT3011,Cấu trúc dữ liệu và thuật toán,LT+BT,Điều chỉnh ĐK,51,48,3,24,1.1,26.400000000000002
+176465,20261,IT3011,Cấu trúc dữ liệu và thuật toán,LT+BT,Điều chỉnh ĐK,13,40,4,64,1.0,64.0
+172859,20261,IT3030,Kiến trúc máy tính,LT+BT,Điều chỉnh ĐK,136,135,4,64,1.5,96.0
+172860,20261,IT3030,Kiến trúc máy tính,LT+BT,Điều chỉnh ĐK,134,135,4,64,1.5,96.0
+172861,20261,IT3030,Kiến trúc máy tính,LT+BT,Điều chỉnh ĐK,139,135,4,64,1.5,96.0
+172862,20261,IT3030,Kiến trúc máy tính,LT+BT,Điều chỉnh ĐK,135,135,4,64,1.5,96.0
+175722,20261,IT3030,Kiến trúc máy tính,LT+BT,Điều chỉnh ĐK,50,50,4,64,1.1,70.4
+172872,20261,IT3040,Kỹ thuật lập trình,LT+BT,Điều chỉnh ĐK,87,90,2,32,1.3,41.6
+172873,20261,IT3040,Kỹ thuật lập trình,LT+BT,Điều chỉnh ĐK,92,90,2,32,1.3,41.6
+176466,20261,IT3040,Kỹ thuật lập trình,LT+BT,Điều chỉnh ĐK,9,40,4,64,1.0,64.0
+768126,20261,IT3040,Kỹ thuật lập trình,TN,Điều chỉnh ĐK,26,40,3,15,1.0,15.0
+768127,20261,IT3040,Kỹ thuật lập trình,TN,Điều chỉnh ĐK,39,40,3,15,1.0,15.0
+768128,20261,IT3040,Kỹ thuật lập trình,TN,Điều chỉnh ĐK,35,40,3,15,1.0,15.0
+768129,20261,IT3040,Kỹ thuật lập trình,TN,Điều chỉnh ĐK,39,40,3,15,1.0,15.0
+768130,20261,IT3040,Kỹ thuật lập trình,TN,Điều chỉnh ĐK,40,40,3,15,1.0,15.0
+171203,20261,IT3070,Nguyên lý hệ điều hành,LT+BT,Điều chỉnh ĐK,119,120,4,64,1.4,89.6
+171204,20261,IT3070,Nguyên lý hệ điều hành,LT+BT,Điều chỉnh ĐK,80,120,4,64,1.4,89.6
+171205,20261,IT3070,Nguyên lý hệ điều hành,LT+BT,Điều chỉnh ĐK,123,120,4,64,1.4,89.6
+171206,20261,IT3080,Mạng máy tính,LT+BT,Điều chỉnh ĐK,119,120,3,48,1.4,67.19999999999999
+171207,20261,IT3080,Mạng máy tính,LT+BT,Điều chỉnh ĐK,122,120,3,48,1.4,67.19999999999999
+171208,20261,IT3080,Mạng máy tính,LT+BT,Điều chỉnh ĐK,79,120,3,48,1.4,67.19999999999999
+172874,20261,IT3080,Mạng máy tính,LT+BT,Điều chỉnh ĐK,90,90,3,48,1.3,62.400000000000006
+768131,20261,IT3080,Mạng máy tính,TN,Điều chỉnh ĐK,14,40,3,15,1.0,15.0
+768132,20261,IT3080,Mạng máy tính,TN,Điều chỉnh ĐK,40,40,3,15,1.0,15.0
+768133,20261,IT3080,Mạng máy tính,TN,Điều chỉnh ĐK,39,40,3,15,1.0,15.0
+768134,20261,IT3080,Mạng máy tính,TN,Điều chỉnh ĐK,40,40,3,15,1.0,15.0
+768135,20261,IT3080,Mạng máy tính,TN,Điều chỉnh ĐK,40,40,3,15,1.0,15.0
+768136,20261,IT3080,Mạng máy tính,TN,Điều chỉnh ĐK,40,40,3,15,1.0,15.0
+768137,20261,IT3080,Mạng máy tính,TN,Điều chỉnh ĐK,39,40,3,15,1.0,15.0
+768138,20261,IT3080,Mạng máy tính,TN,Điều chỉnh ĐK,40,40,3,15,1.0,15.0
+768141,20261,IT3080,Mạng máy tính,TN,Điều chỉnh ĐK,39,40,3,15,1.0,15.0
+768142,20261,IT3080,Mạng máy tính,TN,Điều chỉnh ĐK,39,40,3,15,1.0,15.0
+768143,20261,IT3080,Mạng máy tính,TN,Điều chỉnh ĐK,40,40,3,15,1.0,15.0
+173211,20261,IT3083,Mạng máy tính,LT+BT,Điều chỉnh ĐK,42,70,3,48,1.2,57.599999999999994
+174753,20261,IT3087,Máy tính và mạng máy tính,LT+BT,Điều chỉnh ĐK,100,100,3,48,1.3,62.400000000000006
+768153,20261,IT3087,Máy tính và mạng máy tính,TN,Điều chỉnh ĐK,50,50,3,15,1.1,16.5
+768154,20261,IT3087,Máy tính và mạng máy tính,TN,Điều chỉnh ĐK,49,50,3,15,1.1,16.5
+172878,20261,IT3090,Cơ sở dữ liệu,LT+BT,Điều chỉnh ĐK,151,150,3,48,1.5,72.0
+172890,20261,IT3090,Cơ sở dữ liệu,LT+BT,Điều chỉnh ĐK,150,150,3,48,1.5,72.0
+175682,20261,IT3090,Cơ sở dữ liệu,LT+BT,Điều chỉnh ĐK,47,48,3,48,1.1,52.800000000000004
+768155,20261,IT3090,Cơ sở dữ liệu,TN,Điều chỉnh ĐK,47,50,3,15,1.1,16.5
+768156,20261,IT3090,Cơ sở dữ liệu,TN,Điều chỉnh ĐK,36,40,3,15,1.0,15.0
+768157,20261,IT3090,Cơ sở dữ liệu,TN,Điều chỉnh ĐK,40,40,3,15,1.0,15.0
+768158,20261,IT3090,Cơ sở dữ liệu,TN,Điều chỉnh ĐK,40,40,3,15,1.0,15.0
+768159,20261,IT3090,Cơ sở dữ liệu,TN,Điều chỉnh ĐK,38,40,3,15,1.0,15.0
+768160,20261,IT3090,Cơ sở dữ liệu,TN,Điều chỉnh ĐK,39,40,3,15,1.0,15.0
+768161,20261,IT3090,Cơ sở dữ liệu,TN,Điều chỉnh ĐK,39,40,3,15,1.0,15.0
+768162,20261,IT3090,Cơ sở dữ liệu,TN,Điều chỉnh ĐK,40,40,3,15,1.0,15.0
+768163,20261,IT3090,Cơ sở dữ liệu,TN,Điều chỉnh ĐK,29,40,3,15,1.0,15.0
+172863,20261,IT3100,Lập trình hướng đối tượng,LT+BT,Điều chỉnh ĐK,135,135,3,48,1.5,72.0
+172864,20261,IT3100,Lập trình hướng đối tượng,LT+BT,Điều chỉnh ĐK,133,135,3,48,1.5,72.0
+172865,20261,IT3100,Lập trình hướng đối tượng,LT+BT,Điều chỉnh ĐK,134,135,3,48,1.5,72.0
+172866,20261,IT3100,Lập trình hướng đối tượng,LT+BT,Điều chỉnh ĐK,134,135,3,48,1.5,72.0
+175723,20261,IT3100,Lập trình hướng đối tượng,LT+BT,Điều chỉnh ĐK,52,50,3,48,1.1,52.800000000000004
+176467,20261,IT3100,Lập trình hướng đối tượng,LT+BT,Điều chỉnh ĐK,14,40,4,64,1.0,64.0
+172888,20261,IT3120,Phân tích và thiết kế hệ thống,LT+BT,Điều chỉnh ĐK,100,100,3,48,1.3,62.400000000000006
+172889,20261,IT3120,Phân tích và thiết kế hệ thống,LT+BT,Điều chỉnh ĐK,99,100,3,48,1.3,62.400000000000006
+172886,20261,IT3160,Nhập môn Trí tuệ nhân tạo,LT+BT,Điều chỉnh ĐK,85,130,2,32,1.5,48.0
+172887,20261,IT3160,Nhập môn Trí tuệ nhân tạo,LT+BT,Điều chỉnh ĐK,130,130,2,32,1.5,48.0
+171209,20261,IT3170,Thuật toán ứng dụng,LT+BT,Điều chỉnh ĐK,145,140,2,32,1.5,48.0
+171210,20261,IT3170,Thuật toán ứng dụng,LT+BT,Điều chỉnh ĐK,140,140,2,32,1.5,48.0
+172882,20261,IT3170,Thuật toán ứng dụng,LT+BT,Điều chỉnh ĐK,139,140,2,32,1.5,48.0
+172883,20261,IT3170,Thuật toán ứng dụng,LT+BT,Điều chỉnh ĐK,140,140,2,32,1.5,48.0
+172884,20261,IT3170,Thuật toán ứng dụng,LT+BT,Điều chỉnh ĐK,140,140,2,32,1.5,48.0
+172885,20261,IT3170,Thuật toán ứng dụng,LT+BT,Điều chỉnh ĐK,139,140,2,32,1.5,48.0
+175683,20261,IT3170,Thuật toán ứng dụng,LT+BT,Điều chỉnh ĐK,80,80,2,32,1.2,38.4
+768165,20261,IT3170,Thuật toán ứng dụng,TN,Điều chỉnh ĐK,40,40,3,15,1.0,15.0
+768166,20261,IT3170,Thuật toán ứng dụng,TN,Điều chỉnh ĐK,41,40,3,15,1.0,15.0
+768167,20261,IT3170,Thuật toán ứng dụng,TN,Điều chỉnh ĐK,40,40,3,15,1.0,15.0
+768168,20261,IT3170,Thuật toán ứng dụng,TN,Điều chỉnh ĐK,40,40,3,15,1.0,15.0
+768169,20261,IT3170,Thuật toán ứng dụng,TN,Điều chỉnh ĐK,41,40,3,15,1.0,15.0
+768170,20261,IT3170,Thuật toán ứng dụng,TN,Điều chỉnh ĐK,41,40,3,15,1.0,15.0
+768171,20261,IT3170,Thuật toán ứng dụng,TN,Điều chỉnh ĐK,40,40,3,15,1.0,15.0
+768172,20261,IT3170,Thuật toán ứng dụng,TN,Điều chỉnh ĐK,40,40,3,15,1.0,15.0
+768173,20261,IT3170,Thuật toán ứng dụng,TN,Điều chỉnh ĐK,40,40,3,15,1.0,15.0
+768174,20261,IT3170,Thuật toán ứng dụng,TN,Điều chỉnh ĐK,34,40,3,15,1.0,15.0
+768175,20261,IT3170,Thuật toán ứng dụng,TN,Điều chỉnh ĐK,40,40,3,15,1.0,15.0
+768176,20261,IT3170,Thuật toán ứng dụng,TN,Điều chỉnh ĐK,28,40,3,15,1.0,15.0
+768177,20261,IT3170,Thuật toán ứng dụng,TN,Điều chỉnh ĐK,38,40,3,15,1.0,15.0
+768178,20261,IT3170,Thuật toán ứng dụng,TN,Điều chỉnh ĐK,37,40,3,15,1.0,15.0
+768179,20261,IT3170,Thuật toán ứng dụng,TN,Điều chỉnh ĐK,38,40,3,15,1.0,15.0
+768180,20261,IT3170,Thuật toán ứng dụng,TN,Điều chỉnh ĐK,33,40,3,15,1.0,15.0
+768181,20261,IT3170,Thuật toán ứng dụng,TN,Điều chỉnh ĐK,40,40,3,15,1.0,15.0
+768182,20261,IT3170,Thuật toán ứng dụng,TN,Điều chỉnh ĐK,40,40,3,15,1.0,15.0
+768183,20261,IT3170,Thuật toán ứng dụng,TN,Điều chỉnh ĐK,40,40,3,15,1.0,15.0
+768184,20261,IT3170,Thuật toán ứng dụng,TN,Điều chỉnh ĐK,40,40,3,15,1.0,15.0
+768185,20261,IT3170,Thuật toán ứng dụng,TN,Điều chỉnh ĐK,39,40,3,15,1.0,15.0
+768186,20261,IT3170,Thuật toán ứng dụng,TN,Điều chỉnh ĐK,34,40,3,15,1.0,15.0
+768187,20261,IT3170,Thuật toán ứng dụng,TN,Điều chỉnh ĐK,39,40,3,15,1.0,15.0
+768188,20261,IT3170,Thuật toán ứng dụng,TN,Điều chỉnh ĐK,40,40,3,15,1.0,15.0
+172879,20261,IT3180,Nhập môn công nghệ phần mềm,LT+BT,Điều chỉnh ĐK,152,160,4,32,1.5,48.0
+172880,20261,IT3180,Nhập môn công nghệ phần mềm,LT+BT,Điều chỉnh ĐK,159,160,4,32,1.5,48.0
+172881,20261,IT3180,Nhập môn công nghệ phần mềm,LT+BT,Điều chỉnh ĐK,160,160,4,32,1.5,48.0
+175793,20261,IT3180,Nhập môn công nghệ phần mềm,LT+BT,Điều chỉnh ĐK,43,45,4,32,1.1,35.2
+171144,20261,IT3190,Nhập môn Học máy và khai phá dữ liệu,LT+BT,Điều chỉnh ĐK,136,135,4,64,1.5,96.0
+171145,20261,IT3190,Nhập môn Học máy và khai phá dữ liệu,LT+BT,Điều chỉnh ĐK,140,135,4,64,1.5,96.0
+172876,20261,IT3190,Nhập môn Học máy và khai phá dữ liệu,LT+BT,Điều chỉnh ĐK,138,140,4,64,1.5,96.0
+172877,20261,IT3190,Nhập môn Học máy và khai phá dữ liệu,LT+BT,Điều chỉnh ĐK,136,140,4,64,1.5,96.0
+175684,20261,IT3190,Nhập môn Học máy và khai phá dữ liệu,LT+BT,Điều chỉnh ĐK,45,45,4,64,1.1,70.4
+175787,20261,IT3190,Nhập môn Học máy và khai phá dữ liệu,LT+BT,Điều chỉnh ĐK,50,60,4,64,1.1,70.4
+176394,20261,IT3190,Nhập môn Học máy và khai phá dữ liệu,LT+BT,Điều chỉnh ĐK,20,40,4,64,1.0,64.0
+171301,20261,IT3210,C Programming Language,LT+BT,Đăng ký,99,100,2,32,1.3,41.6
+171302,20261,IT3210,C Programming Language,LT+BT,Đăng ký,92,100,2,32,1.3,41.6
+171303,20261,IT3220,C Programming (Introduction),BT,Đăng ký,35,35,4,64,1.0,64.0
+171304,20261,IT3220,C Programming (Introduction),BT,Đăng ký,31,35,4,64,1.0,64.0
+171305,20261,IT3220,C Programming (Introduction),BT,Đăng ký,36,35,4,64,1.0,64.0
+171306,20261,IT3220,C Programming (Introduction),BT,Đăng ký,35,35,4,64,1.0,64.0
+171307,20261,IT3220,C Programming (Introduction),BT,Đăng ký,32,35,4,64,1.0,64.0
+171308,20261,IT3220,C Programming (Introduction),BT,Đăng ký,35,35,4,64,1.0,64.0
+171182,20261,IT3230,Lập trình C cơ bản,BT,Điều chỉnh ĐK,39,40,4,64,1.0,64.0
+171183,20261,IT3230,Lập trình C cơ bản,BT,Điều chỉnh ĐK,39,40,4,64,1.0,64.0
+171331,20261,IT3230,Lập trình C cơ bản,BT,Điều chỉnh ĐK,32,40,4,64,1.0,64.0
+171276,20261,IT3420,Điện tử cho CNTT,LT+BT,Điều chỉnh ĐK,151,150,3,48,1.5,72.0
+171277,20261,IT3420,Điện tử cho CNTT,LT+BT,Điều chỉnh ĐK,149,150,3,48,1.5,72.0
+171201,20261,IT4015,Nhập môn an toàn thông tin,LT+BT,Điều chỉnh ĐK,130,130,4,64,1.5,96.0
+171202,20261,IT4015,Nhập môn an toàn thông tin,LT+BT,Điều chỉnh ĐK,133,130,4,64,1.5,96.0
+172875,20261,IT4015,Nhập môn an toàn thông tin,LT+BT,Điều chỉnh ĐK,157,150,4,64,1.5,96.0
+172932,20261,IT4025,Mật mã ứng dụng,LT+BT,Điều chỉnh ĐK,63,80,4,64,1.2,76.8
+171148,20261,IT4062,Thực hành Lập trình mạng,BT,Điều chỉnh ĐK,40,37,4,64,1.0,64.0
+171149,20261,IT4062,Thực hành Lập trình mạng,BT,Điều chỉnh ĐK,37,37,4,64,1.0,64.0
+171150,20261,IT4062,Thực hành Lập trình mạng,BT,Điều chỉnh ĐK,35,37,4,64,1.0,64.0
+171151,20261,IT4062,Thực hành Lập trình mạng,BT,Điều chỉnh ĐK,40,37,4,64,1.0,64.0
+171152,20261,IT4062,Thực hành Lập trình mạng,BT,Điều chỉnh ĐK,38,37,4,64,1.0,64.0
+171153,20261,IT4062,Thực hành Lập trình mạng,BT,Điều chỉnh ĐK,37,37,4,64,1.0,64.0
+171154,20261,IT4062,Thực hành Lập trình mạng,BT,Điều chỉnh ĐK,38,37,4,64,1.0,64.0
+171155,20261,IT4062,Thực hành Lập trình mạng,BT,Điều chỉnh ĐK,37,37,4,64,1.0,64.0
+175791,20261,IT4079,Ngôn ngữ và phương pháp dịch,LT+BT,Điều chỉnh ĐK,41,40,3,48,1.0,48.0
+171199,20261,IT4082,Kỹ thuật phần mềm,LT+BT,Điều chỉnh ĐK,132,130,3,24,1.5,36.0
+171200,20261,IT4082,Kỹ thuật phần mềm,LT+BT,Điều chỉnh ĐK,132,130,3,24,1.5,36.0
+171266,20261,IT4110,Tính toán khoa học,LT+BT,Điều chỉnh ĐK,119,120,4,64,1.4,89.6
+171267,20261,IT4110,Tính toán khoa học,LT+BT,Điều chỉnh ĐK,126,120,4,64,1.4,89.6
+171268,20261,IT4110,Tính toán khoa học,LT+BT,Điều chỉnh ĐK,123,120,4,64,1.4,89.6
+171269,20261,IT4172,Xử lý tín hiệu,LT+BT,Điều chỉnh ĐK,105,110,3,48,1.4,67.19999999999999
+171270,20261,IT4172,Xử lý tín hiệu,LT+BT,Điều chỉnh ĐK,110,110,3,48,1.4,67.19999999999999
+171271,20261,IT4172,Xử lý tín hiệu,LT+BT,Điều chỉnh ĐK,112,110,3,48,1.4,67.19999999999999
+172891,20261,IT4172,Xử lý tín hiệu,LT+BT,Điều chỉnh ĐK,129,130,3,48,1.5,72.0
+172892,20261,IT4172,Xử lý tín hiệu,LT+BT,Điều chỉnh ĐK,102,130,3,48,1.5,72.0
+175676,20261,IT4210,Hệ nhúng,LT+BT,Điều chỉnh ĐK,62,60,3,48,1.1,52.800000000000004
+768193,20261,IT4210,Hệ nhúng,TN,Điều chỉnh ĐK,40,40,5,15,1.0,15.0
+768194,20261,IT4210,Hệ nhúng,TN,Điều chỉnh ĐK,22,40,5,15,1.0,15.0
+172900,20261,IT4244,Quản trị dự án CNTT,LT+BT,Điều chỉnh ĐK,151,150,3,48,1.5,72.0
+172930,20261,IT4263,An ninh mạng,LT+BT,Điều chỉnh ĐK,86,100,2,32,1.3,41.6
+768196,20261,IT4263,An ninh mạng,TN,Điều chỉnh ĐK,21,40,6,30,1.0,30.0
+768197,20261,IT4263,An ninh mạng,TN,Điều chỉnh ĐK,40,40,6,30,1.0,30.0
+768198,20261,IT4263,An ninh mạng,TN,Điều chỉnh ĐK,25,40,6,30,1.0,30.0
+172906,20261,IT4341,Hệ trợ giúp quyết định,LT+BT,Điều chỉnh ĐK,51,50,3,48,1.1,52.800000000000004
+172907,20261,IT4350,Kiến trúc các hệ thống thông tin và ứng dụng,LT+BT,Điều chỉnh ĐK,57,60,4,64,1.1,70.4
+171146,20261,IT4409,Công nghệ Web và dịch vụ trực tuyến,LT+BT,Điều chỉnh ĐK,100,130,4,64,1.5,96.0
+171147,20261,IT4409,Công nghệ Web và dịch vụ trực tuyến,LT+BT,Điều chỉnh ĐK,140,140,4,64,1.5,96.0
+172920,20261,IT4409,Công nghệ Web và dịch vụ trực tuyến,LT+BT,Điều chỉnh ĐK,145,140,4,64,1.5,96.0
+172921,20261,IT4409,Công nghệ Web và dịch vụ trực tuyến,LT+BT,Điều chỉnh ĐK,57,140,4,64,1.5,96.0
+175789,20261,IT4409,Công nghệ Web và dịch vụ trực tuyến,LT+BT,Điều chỉnh ĐK,55,50,4,64,1.1,70.4
+172903,20261,IT4441,Giao diện và trải nghiệm người dùng,LT+BT,Điều chỉnh ĐK,43,80,4,64,1.2,76.8
+172904,20261,IT4490,Thiết kế và xây dựng phần mềm,LT+BT,Điều chỉnh ĐK,68,70,4,64,1.2,76.8
+175677,20261,IT4490,Thiết kế và xây dựng phần mềm,LT+BT,Điều chỉnh ĐK,42,40,4,64,1.0,64.0
+172905,20261,IT4501,Đảm bảo chất lượng Phần mềm,LT+BT,Điều chỉnh ĐK,41,70,3,48,1.2,57.599999999999994
+171211,20261,IT4593,Nhập môn kỹ thuật truyền thông,LT,Đang xếp TKB,0,500,3,36,1.5,54.0
+171212,20261,IT4593,Nhập môn kỹ thuật truyền thông,BT,Điều chỉnh ĐK,127,125,3,15,1.5,22.5
+171213,20261,IT4593,Nhập môn kỹ thuật truyền thông,BT,Điều chỉnh ĐK,104,125,3,15,1.5,22.5
+171214,20261,IT4593,Nhập môn kỹ thuật truyền thông,BT,Điều chỉnh ĐK,125,125,3,15,1.5,22.5
+171215,20261,IT4593,Nhập môn kỹ thuật truyền thông,BT,Điều chỉnh ĐK,122,125,3,15,1.5,22.5
+172893,20261,IT4593,Nhập môn kỹ thuật truyền thông,LT,Đang xếp TKB,0,300,3,36,1.5,54.0
+172894,20261,IT4593,Nhập môn kỹ thuật truyền thông,BT,Điều chỉnh ĐK,128,150,3,15,1.5,22.5
+172895,20261,IT4593,Nhập môn kỹ thuật truyền thông,BT,Điều chỉnh ĐK,149,150,3,15,1.5,22.5
+172922,20261,IT4611,Các hệ thống phân tán và ứng dụng,LT+BT,Điều chỉnh ĐK,101,100,3,24,1.3,31.200000000000003
+172923,20261,IT4611,Các hệ thống phân tán và ứng dụng,LT+BT,Điều chỉnh ĐK,101,100,3,24,1.3,31.200000000000003
+172917,20261,IT4613,Hệ gợi ý,LT+BT,Điều chỉnh ĐK,57,70,4,64,1.2,76.8
+172918,20261,IT4613,Hệ gợi ý,LT+BT,Điều chỉnh ĐK,60,70,4,64,1.2,76.8
+172926,20261,IT4651,Thiết kế và triển khai mạng IP,LT+BT,Điều chỉnh ĐK,87,90,2,32,1.3,41.6
+768199,20261,IT4651,Thiết kế và triển khai mạng IP,TN,Điều chỉnh ĐK,23,40,6,30,1.0,30.0
+768200,20261,IT4651,Thiết kế và triển khai mạng IP,TN,Điều chỉnh ĐK,39,40,6,30,1.0,30.0
+768201,20261,IT4651,Thiết kế và triển khai mạng IP,TN,Điều chỉnh ĐK,25,40,6,30,1.0,30.0
+172901,20261,IT4653,Học sâu và ứng dụng,LT+BT,Điều chỉnh ĐK,70,70,3,48,1.2,57.599999999999994
+172902,20261,IT4653,Học sâu và ứng dụng,LT+BT,Điều chỉnh ĐK,46,70,3,48,1.2,57.599999999999994
+175678,20261,IT4653,Học sâu và ứng dụng,LT+BT,Điều chỉnh ĐK,37,45,3,48,1.1,52.800000000000004
+172919,20261,IT4663,Tối ưu lập kế hoạch,LT,Đang xếp TKB,0,70,3,48,1.2,57.599999999999994
+175679,20261,IT4663,Tối ưu lập kế hoạch,LT,Đang xếp TKB,0,40,3,48,1.0,48.0
+176285,20261,IT4663,Tối ưu lập kế hoạch,BT,Điều chỉnh ĐK,40,40,3,15,1.0,15.0
+176288,20261,IT4663,Tối ưu lập kế hoạch,BT,Điều chỉnh ĐK,21,35,3,15,1.0,15.0
+176289,20261,IT4663,Tối ưu lập kế hoạch,BT,Điều chỉnh ĐK,14,35,3,15,1.0,15.0
+172931,20261,IT4681,Truyền thông đa phương tiện,LT+BT,Điều chỉnh ĐK,18,45,3,48,1.1,52.800000000000004
+768202,20261,IT4681,Truyền thông đa phương tiện,TN,Điều chỉnh ĐK,18,40,5,15,1.0,15.0
+171141,20261,IT4735,IoT và ứng dụng,LT+BT,Điều chỉnh ĐK,60,84,3,48,1.3,62.400000000000006
+172928,20261,IT4735,IoT và ứng dụng,LT+BT,Điều chỉnh ĐK,78,75,3,48,1.2,57.599999999999994
+172929,20261,IT4735,IoT và ứng dụng,LT+BT,Điều chỉnh ĐK,80,75,3,48,1.2,57.599999999999994
+173207,20261,IT4735,IoT và ứng dụng,LT+BT,Điều chỉnh ĐK,46,40,3,48,1.0,48.0
+175680,20261,IT4735,IoT và ứng dụng,LT+BT,Điều chỉnh ĐK,66,75,3,48,1.2,57.599999999999994
+176395,20261,IT4772,Xử lý ngôn ngữ tự nhiên,LT+BT,Điều chỉnh ĐK,24,40,4,64,1.0,64.0
+171142,20261,IT4785,Phát triển ứng dụng cho thiết bị di động,LT+BT,Điều chỉnh ĐK,90,84,3,48,1.3,62.400000000000006
+171143,20261,IT4785,Phát triển ứng dụng cho thiết bị di động,LT+BT,Điều chỉnh ĐK,88,84,3,48,1.3,62.400000000000006
+172924,20261,IT4785,Phát triển ứng dụng cho thiết bị di động,LT+BT,Điều chỉnh ĐK,106,120,3,48,1.4,67.19999999999999
+172925,20261,IT4785,Phát triển ứng dụng cho thiết bị di động,LT+BT,Điều chỉnh ĐK,120,120,3,48,1.4,67.19999999999999
+175790,20261,IT4785,Phát triển ứng dụng cho thiết bị di động,LT+BT,Điều chỉnh ĐK,52,50,3,48,1.1,52.800000000000004
+172915,20261,IT4788,Phát triển ứng dụng đa nền tảng,LT+BT,Điều chỉnh ĐK,46,60,4,64,1.1,70.4
+172916,20261,IT4788,Phát triển ứng dụng đa nền tảng,LT+BT,Điều chỉnh ĐK,60,60,4,64,1.1,70.4
+176309,20261,IT4863,Tìm kiếm thông tin,LT+BT,Điều chỉnh ĐK,52,60,4,64,1.1,70.4
+172909,20261,IT4906,Tính toán tiến hóa,LT+BT,Điều chỉnh ĐK,70,70,4,64,1.2,76.8
+172910,20261,IT4906,Tính toán tiến hóa,LT+BT,Điều chỉnh ĐK,56,70,4,64,1.2,76.8
+172911,20261,IT4930,Nhập môn Khoa học dữ liệu,LT+BT,Điều chỉnh ĐK,131,150,3,48,1.5,72.0
+175788,20261,IT4930,Nhập môn Khoa học dữ liệu,LT+BT,Điều chỉnh ĐK,59,55,3,48,1.1,52.800000000000004
+172912,20261,IT4931,Lưu trữ và xử lý dữ liệu lớn,LT+BT,Điều chỉnh ĐK,98,130,4,64,1.5,96.0
+172927,20261,IT4931,Lưu trữ và xử lý dữ liệu lớn,LT+BT,Điều chỉnh ĐK,79,100,4,64,1.3,83.2
+175681,20261,IT4931,Lưu trữ và xử lý dữ liệu lớn,LT+BT,Điều chỉnh ĐK,58,60,4,64,1.1,70.4
+176397,20261,IT4931,Lưu trữ và xử lý dữ liệu lớn,LT+BT,Điều chỉnh ĐK,23,40,4,64,1.0,64.0
+176396,20261,IT5409,Thị giác máy tính,LT+BT,Điều chỉnh ĐK,16,40,4,64,1.0,64.0
+176355,20261,IT5410,Nền tảng AI tạo sinh,LT+BT,Điều chỉnh ĐK,60,80,4,64,1.2,76.8
+176356,20261,IT5411,Truy vấn dữ liệu,LT+BT,Điều chỉnh ĐK,59,80,3,48,1.2,57.599999999999994
+176357,20261,IT5412,Mô hình ngôn ngữ lớn,LT+BT,Điều chỉnh ĐK,61,80,4,64,1.2,76.8
+176358,20261,IT5413,Mô hình tạo sinh hình ảnh và video,LT+BT,Điều chỉnh ĐK,63,80,4,64,1.2,76.8
+176359,20261,IT5414,Vận hành hệ thống học máy,LT+BT,Điều chỉnh ĐK,57,80,3,48,1.2,57.599999999999994
+172913,20261,IT5425,Quản trị dữ liệu và trực quan hóa,LT+BT,Điều chỉnh ĐK,62,70,3,48,1.2,57.599999999999994
+172914,20261,IT5425,Quản trị dữ liệu và trực quan hóa,LT+BT,Điều chỉnh ĐK,69,70,3,48,1.2,57.599999999999994
+176354,20261,IT5452,Các công nghệ truyền thông trên ô tô,LT+BT,Điều chỉnh ĐK,30,70,3,48,1.2,57.599999999999994
