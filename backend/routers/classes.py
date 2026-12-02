@@ -35,12 +35,15 @@ def create_class(class_in: ClassCreate, db: Session = Depends(get_db)):
 
 @router.put("/{class_id}", response_model=ClassResponse)
 def update_class(class_id: str, class_update: ClassUpdate, db: Session = Depends(get_db)):
-    db_class = crud_classes.get_class(db, class_id=class_id)
+    db_class = crud_classes.get_class(db, class_id=class_id, for_update=True)
     if not db_class:
         raise HTTPException(status_code=404, detail=f"Không tìm thấy lớp học phần '{class_id}'")
     if class_update.course_id and not crud_course.get_course(db, course_id=class_update.course_id):
         raise HTTPException(status_code=400, detail=f"Mã học phần '{class_update.course_id}' không tồn tại")
-    return crud_classes.update_class(db, db_class=db_class, class_update=class_update)
+    try:
+        return crud_classes.update_class(db, db_class=db_class, class_update=class_update)
+    except ValueError as exc:
+        raise HTTPException(status_code=422, detail=str(exc)) from exc
 
 @router.delete("/{class_id}", status_code=status.HTTP_204_NO_CONTENT)
 def delete_class(class_id: str, db: Session = Depends(get_db)):

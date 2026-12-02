@@ -3,6 +3,7 @@ from pathlib import Path
 import numpy as np
 
 from ga.models import (
+    ClassId,
     FloatArray,
     LecturerCourseRole,
     RoleMatrix,
@@ -15,10 +16,10 @@ from ga.conflict import build_conflict_graph
 
 
 def build_problem(
-    classes: dict[int, ScheduledClass],
+    classes: dict[ClassId, ScheduledClass],
     lecturers: dict[str, Lecturer],
     lecturer_course_roles: dict[tuple[str, str], LecturerCourseRole],
-    fixed_assignments: dict[int, str] | None = None,
+    fixed_assignments: dict[ClassId, str] | None = None,
 ) -> GAProblem:
     """Build a complete GAProblem from loaded datasets."""
 
@@ -26,7 +27,7 @@ def build_problem(
     # 1. Build external ID <-> internal index mappings
     # --------------------------------------------------------
 
-    class_idx_to_id = tuple(sorted(classes.keys()))
+    class_idx_to_id = tuple(sorted(classes, key=lambda class_id: (isinstance(class_id, str), class_id)))
 
     class_id_to_idx = {class_id: idx for idx, class_id in enumerate(class_idx_to_id)}
 
@@ -62,7 +63,7 @@ def build_problem(
     candidates_by_class: list[list[int]] = [[] for _ in range(number_of_classes)]
     classes_by_lecturer: list[list[int]] = [[] for _ in range(number_of_lecturers)]
 
-    classes_without_candidates: list[tuple[int, str]] = []
+    classes_without_candidates: list[tuple[ClassId, str]] = []
 
     for class_idx, class_id in enumerate(class_idx_to_id):
         course_id = classes[class_id].info.course_id

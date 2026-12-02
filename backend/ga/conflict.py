@@ -2,7 +2,7 @@ from itertools import combinations
 
 import numpy as np
 
-from ga.models import ScheduledClass, BoolMatrix
+from ga.models import BoolMatrix, ClassId, ScheduledClass
 
 
 def _sessions_overlap(
@@ -32,8 +32,8 @@ def _sessions_overlap(
 
 
 def build_conflict_graph(
-    classes: dict[int, ScheduledClass],
-    class_id_to_idx: dict[int, int],
+    classes: dict[ClassId, ScheduledClass],
+    class_id_to_idx: dict[ClassId, int],
 ) -> tuple[list[list[int]], BoolMatrix]:
     """
     Build the class conflict graph.

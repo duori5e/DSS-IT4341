@@ -1,4 +1,5 @@
-from sqlalchemy import Column, String, Integer, Float, ForeignKey
+from sqlalchemy import JSON, Column, String, Integer, Float, ForeignKey
+from sqlalchemy.orm import relationship
 from database.connection import Base
 
 class Course(Base):
@@ -34,7 +35,7 @@ class ClassSection(Base):
     session_no = Column(Integer)
     day = Column(String)
     time = Column(String)
-    period = Column(Integer, nullable=True)
+    period = Column(String, nullable=True)
     weeks = Column(String)
     room = Column(String)
     requires_lab = Column(String)
@@ -43,6 +44,25 @@ class ClassSection(Base):
     status = Column(String)
     class_type = Column(String)
     management_code = Column(String)
+
+    sessions = relationship(
+        "ClassSession", order_by="ClassSession.session_no", lazy="selectin",
+        cascade="all, delete-orphan", passive_deletes=True,
+    )
+
+
+class ClassSession(Base):
+    __tablename__ = "class_sessions"
+
+    class_id = Column(String, ForeignKey("classes.class_id", ondelete="CASCADE"), primary_key=True)
+    session_no = Column(Integer, primary_key=True)
+    day = Column(Integer, nullable=False)
+    start_minute = Column(Integer, nullable=False)
+    end_minute = Column(Integer, nullable=False)
+    period = Column(String)
+    weeks = Column(JSON, nullable=False)
+    room = Column(String)
+    session_periods = Column(Integer, nullable=False)
 
 
 class LecturerCourse(Base):

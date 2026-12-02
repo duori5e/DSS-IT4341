@@ -12,6 +12,7 @@ IntArray = NDArray[np.int16]
 BoolMatrix = NDArray[np.bool_]
 RoleMatrix = NDArray[np.int8]
 FloatArray = NDArray[np.float32]
+ClassId = int | str
 
 
 class LecturerCourseRole(IntEnum):
@@ -51,8 +52,8 @@ class ClassInfo:
     Stores static information of one class.
     """
 
-    class_id: int
-    term: int
+    class_id: ClassId
+    term: int | str
     course_id: str
 
     notes: str | None
@@ -129,8 +130,8 @@ class GAProblem:
     # ID mappings
     # --------------------------------------------------------
 
-    class_id_to_idx: dict[int, int]
-    class_idx_to_id: tuple[int, ...]
+    class_id_to_idx: dict[ClassId, int]
+    class_idx_to_id: tuple[ClassId, ...]
 
     lecturer_id_to_idx: dict[str, int]
     lecturer_idx_to_id: tuple[str, ...]
@@ -139,7 +140,7 @@ class GAProblem:
     # Original entities
     # --------------------------------------------------------
 
-    classes: dict[int, ScheduledClass]
+    classes: dict[ClassId, ScheduledClass]
     lecturers: dict[str, Lecturer]
 
     # --------------------------------------------------------

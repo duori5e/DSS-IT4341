@@ -8,7 +8,7 @@ from alembic import context
 sys.path.append(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 from database.connection import DATABASE_URL, Base
-from database import models  # Import để Alembic nhận diện toàn bộ 5 bảng
+from database import models  # Import để Alembic nhận diện các bảng
 
 config = context.config
 # Ghi đè sqlalchemy.url bằng biến môi trường DATABASE_URL từ file .env
