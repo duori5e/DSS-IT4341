@@ -1,0 +1,100 @@
+﻿Course_Id,Course_name,Weight,LT+BT,BT,TN
+IT1014,Tin học đại cương,3(2-1-2-6),3,0,6
+IT1016,Tin học đại cương,3(2-1-2-6),3,0,6
+IT1108,Nhập môn lập trình,4(3-0-2-8),3,0,6
+IT1110,Tin học đại cương,4(3-1-1-8),4,0,3
+IT1130,Tin học đại cương,2(1-0-2-4),2,0,6
+IT1140,Tin học đại cương,4(3-1-1-8),4,0,3
+IT2000,Nhập môn CNTT và TT,3(2-0-2-6),2,0,6
+IT2022,Thống kê ứng dụng và quy hoạch thực nghiệm,3(2-2-0-6),4,0,0
+IT2030,Technical Writing and Presentation,3(2-2-0-6),4,0,0
+IT2120,Kiến thức máy tính,2(0-4-0-4),4,0,0
+IT2140,Điện tử cho CNTT lab,2(0-4-0-4),0,4,0
+IT3011,Cấu trúc dữ liệu và thuật toán,2(2-1-0-4),3,0,0
+IT3014,Cấu trúc dữ liệu và GT,2(2-1-0-4),3,0,0
+IT3020,Toán rời rạc,3(3-1-0-6),4,0,0
+IT3030,Kiến trúc máy tính,3(3-1-0-6),4,0,0
+IT3034,Kiến trúc máy tính,3(3-1-0-6),4,0,0
+IT3040,Kỹ thuật lập trình,2(2-0-1-4),2,0,3
+IT3070,Nguyên lý hệ điều hành,3(3-1-0-6),4,0,0
+IT3080,Mạng máy tính,3(3-0-1-6),3,0,3
+IT3083,Mạng máy tính,2(2-1-0-4),3,0,0
+IT3087,Máy tính và mạng máy tính,3(2-1-1-6),3,0,3
+IT3090,Cơ sở dữ liệu,3(2-1-1-6),4,0,3
+IT3094,Cơ sở dữ liệu,3(3-0-1-6),3,0,3
+IT3100,Lập trình hướng đối tượng,2(2-1-0-4),3,0,0
+IT3103,Lập trình hướng đối tượng,3(2-1-1-6),3,0,3
+IT3104,Kỹ thuật lập trình,3(2-2-0-6),4,0,0
+IT3120,Phân tích và thiết kế hệ thống,2(2-1-0-4),3,0,0
+IT3160,Nhập môn Trí tuệ nhân tạo,3(3-1-0-6),4,0,0
+IT3170,Thuật toán ứng dụng,2(2-0-1-4),2,0,3
+IT3180,Nhập môn công nghệ phần mềm,3(2-2-0-6),4,0,0
+IT3190,Nhập môn Học máy và khai phá dữ liệu,3(3-1-0-6),4,0,0
+IT3210,C Programming Language,2(2-0-0-4),2,0,0
+IT3220,C Programming (Introduction),2(0-4-0-4),0,4,0
+IT3230,Lập trình C cơ bản,2(0-4-0-4),0,4,0
+IT3280,Thực hành kiến trúc máy tính,2(0-4-0-4),0,4,0
+IT3283,Kiến trúc máy tính,2(2-1-0-4),3,0,0
+IT3290,Thực hành cơ sở dữ liệu,2(0-4-0-4),0,4,0
+IT3292,Cơ sở dữ liệu,2(2-0-0-4),2,0,0
+IT3420,Điện tử cho CNTT,2(2-1-0-4),3,0,0
+IT3421,Điện tử cho CNTT,2(2-1-1-4),3,0,3
+IT4015,Nhập môn an toàn thông tin,3(3-1-0-6),4,0,0
+IT4025,Mật mã ứng dụng,3(3-1-0-6),4,0,0
+IT4060,Lập trình mạng,2(1-2-0-4),3,0,0
+IT4062,Thực hành Lập trình mạng,2(0-4-0-4),0,4,0
+IT4079,Ngôn ngữ và phương pháp dịch,2(2-1-0-4),3,0,0
+IT4082,Kỹ thuật phần mềm,2(2-1-0-4),3,0,0
+IT4110,Tính toán khoa học,3(3-1-0-6),4,0,0
+IT4172,Xử lý tín hiệu,2(2-1-0-4),3,0,0
+IT4210,Hệ nhúng,3(3-0-1-6),3,0,6
+IT4244,Quản trị dự án CNTT,2(2-1-0-4),3,0,0
+IT4263,An ninh mạng,3(2-0-2-6),2,0,6
+IT4341,Hệ trợ giúp quyết định,2(2-1-0-4),3,0,0
+IT4350,Kiến trúc các hệ thống thông tin và ứng dụng,3(3-1-0-6),4,0,0
+IT4384,Phân tích và thiết kế hệ thống,2(2-1-0-4),3,0,0
+IT4409,Công nghệ Web và dịch vụ trực tuyến,3(2-2-0-6),4,0,0
+IT4441,Giao diện và trải nghiệm người dùng,3(2-2-0-6),4,0,0
+IT4480,Làm việc nhóm và kỹ năng giao tiếp,2(2-1-0-4),3,0,0
+IT4490,Thiết kế và xây dựng phần mềm,3(2-2-0-6),4,0,0
+IT4501,Đảm bảo chất lượng Phần mềm,2(2-1-0-4),3,0,0
+IT4542,Quản trị phát triển phần mềm,2(2-0-0-4),2,0,0
+IT4549,Phát triển phần mềm theo chuẩn kỹ năng ITSS,3(3-1-0-6),4,0,0
+IT4549,Phát triển phần mềm theo chuẩn kỹ năng ITSS,3(2-2-0-6),4,0,0
+IT4593,Nhập môn kỹ thuật truyền thông,2(2-1-0-4),3,0,0
+IT4594,Lý thuyết thông tin và truyền thông số,3(3-1-0-6),4,0,0
+IT4611,Các hệ thống phân tán và ứng dụng,2(2-1-0-4),3,0,0
+IT4613,Hệ gợi ý,3(2-2-0-6),4,0,0
+IT4651,Thiết kế và triển khai mạng IP,3(2-0-2-6),2,0,6
+IT4653,Học sâu và ứng dụng,2(2-1-0-4),3,0,0
+IT4663,Tối ưu lập kế hoạch,3(3-1-0-6),4,0,0
+IT4681,Truyền thông đa phương tiện,3(2-1-1-6),3,0,6
+IT4735,IoT và ứng dụng,2(2-1-0-4),3,0,0
+IT4772,Xử lý ngôn ngữ tự nhiên,3(3-1-0-6),4,0,0
+IT4785,Phát triển ứng dụng cho thiết bị di động,2(2-1-0-4),3,0,0
+IT4788,Phát triển ứng dụng đa nền tảng,3(2-2-0-6),4,0,0
+IT4831,Phòng chống tấn công mạng,2(2-0-1-4),2,0,5
+IT4863,Tìm kiếm thông tin,3(3-1-0-6),2,0,0
+IT4906,Tính toán tiến hóa,3(3-1-0-6),4,0,0
+IT4930,Nhập môn Khoa học dữ liệu,2(2-1-0-4),3,0,0
+IT4931,Lưu trữ và xử lý dữ liệu lớn,3(3-1-0-6),4,0,0
+IT5409,Thị giác máy tính,3(3-1-0-6),4,0,0
+IT5410,Nền tảng AI tạo sinh,3(3-1-0-6),4,0,0
+IT5411,Truy vấn dữ liệu,2(2-1-0-4),3,0,0
+IT5412,Mô hình ngôn ngữ lớn,3(3-1-0-6),4,0,0
+IT5413,Mô hình tạo sinh hình ảnh và video,3(3-1-0-6),4,0,0
+IT5414,Vận hành hệ thống học máy,2(2-1-0-4),3,0,0
+IT5415,Học máy đa thể thức,3(3-1-0-6),4,0,0
+IT5416,Phát triển trí tuệ nhân tạo đáng tin cậy,2(2-1-0-4),3,0,0
+IT5423,Huấn luyện song song phân tán,2(2-1-0-4),3,0,0
+IT5424,Tạo sinh âm thanh,2(2-1-0-4),6,0,0
+IT5425,Quản trị dữ liệu và trực quan hóa,2(2-1-0-4),3,0,0
+IT5428,"AI tạo sinh trong tin sinh học, y học và chăm sóc sức khỏe",2(2-1-0-4),3,0,0
+IT5431,Xây dựng Chatbot và các hệ thống hỏi đáp với AI tạo sinh,2(2-1-0-4),6,0,0
+IT5433,Phát triển phần mềm sử dụng các mô hình ngôn ngữ lớn,2(2-1-0-4),3,0,0
+IT5441,Thiết kế UI/UX cho ô tô,2(2-1-0-4),3,0,0
+IT5444,Automotive App Development,2(2-1-0-4),3,0,0
+IT5445,Hệ điều hành cho ô tô,2(2-1-0-4),3,0,0
+IT5446,Phát triển phần mềm với AUTOSAR,2(2-1-0-4),3,0,0
+IT5449,An toàn thông tin cho ô tô,2(2-1-0-4),3,0,0
+IT5452,Các công nghệ truyền thông trên ô tô,2(2-1-0-4),3,0,0

@@ -1,0 +1,135 @@
+﻿Lecturer_ID,staffID,Lecture_name,Email,Position,Degree,Seniority
+002.004.00074,6023518760206336,Ngô Quỳnh Thu,thu.ngoquynh@hust.edu.vn,"Phó Giáo sư, Khoa Kỹ thuật máy tính",Phó Giáo sư,1996
+002.005.00004,5532168126201856,Trần Đình Khang,khang.trandinh@hust.edu.vn,"Phó Giáo sư, Khoa Khoa học Máy tính",Phó Giáo sư,1999
+002.005.00007,6375971494035456,Phạm Huy Hoàng,hoang.phamhuy@hust.edu.vn,"Giảng viên, Khoa Kỹ thuật máy tính",Tiến sĩ,1998
+002.005.00008,4977536115146752,Lê Đức Trung,trung.leduc@hust.edu.vn,"Giảng viên chính, Khoa Khoa học máy tính",Thạc sĩ,1993
+002.005.00016,5108014335918080,Trương Thị Diệu Linh,linh.truongthidieu@hust.edu.vn,Điều phối viên chương trình đào tạo Global ICT,Phó Giáo sư,2001
+002.005.00017,6202707547258880,Vũ Thị Hương Giang,giang.vuthihuong@hust.edu.vn,"Phó trưởng khoa, Khoa Khoa học Máy tính",Tiến sĩ,2003
+002.005.00019,5747575500046336,Nguyễn Hồng Quang,quang.nguyenhong@hust.edu.vn,"Phó Giáo sư, khoa Kỹ thuật máy tính",Phó Giáo sư,2003
+002.005.00022,6149200307814400,Lê Huy Cường,cuong.lehuy@hust.edu.vn,"Giám đốc, Trung tâm Mạng thông tin",Thạc sĩ,2001
+002.005.00025,5128853517238272,Nhữ Thị Nga,nga.nhuthi@hust.edu.vn,"Cán bộ kỹ thuật, Trung tâm Máy tính",Thạc sĩ,2004
+002.005.00026,5691803470659584,Phạm Thanh Liêm,liem.phamthanh@hust.edu.vn,"Giám đốc, Trung tâm Máy tính và Thực hành",Thạc sĩ,2006
+002.005.00029,5639757593837568,Cao Tuấn Dũng,dung.caotuan@hust.edu.vn,"Phó Hiệu trưởng, Trường Công nghệ Thông tin và Truyền thông",Phó Giáo sư,2002
+002.005.00030,6361352834646016,Vũ Tuyết Trinh,trinh.vutuyet@hust.edu.vn,"Giảng viên, Khoa Khoa học máy tính",Tiến sĩ,2000
+002.005.00034,4756881365008384,Tạ Hải Tùng,tung.tahai@hust.edu.vn,"Phó Giám đốc, Đại học Bách khoa Hà Nội",Phó Giáo sư,2005
+002.005.00037,5109955661135872,Phạm Quang Dũng,dung.phamquang@hust.edu.vn,"Giảng viên, Khoa Khoa học máy tính",Tiến sĩ,2006
+002.005.00042,5913030994952192,Ngô Lam Trung,trung.ngolam@hust.edu.vn,"Phó Trưởng Bộ môn, Khoa Kỹ thuật Máy tính",Tiến sĩ,2008
+002.005.00043,5350081041530880,Lã Thế Vinh,vinh.lathe@hust.edu.vn,"Giám đốc trung tâm, Trung tâm NAVIS",Phó Giáo sư,2008
+002.005.00048,6693252405133312,Đỗ Tuấn Anh,anh.dotuan@hust.edu.vn,"Giảng viên, Bộ môn Khoa học Máy tính",Tiến sĩ,2008
+002.005.00049,6657446470746112,Bành Thị Quỳnh Mai,mai.banhthiquynh@hust.edu.vn,"Giảng viên, Khoa Kỹ thuật máy tính",Thạc sĩ,2005
+002.005.00051,5352136317599744,Nguyễn Khánh Phương,phuong.nguyenkhanh@hust.edu.vn,"Giảng viên, Bộ môn Khoa học Máy tính",Tiến sĩ,2005
+002.005.00055,5798402881224704,Nguyễn Hồng Phương,phuong.nguyenhong@hust.edu.vn,"Giảng viên chính, Khoa Khoa học Máy tính",Thạc sĩ,2009
+002.005.00058,4687743196069888,Đỗ Quốc Huy,huy.doquoc@hust.edu.vn,"Giảng viên, Bộ môn Khoa học Máy tính",Tiến sĩ,2006
+002.005.00060,6384910998700032,Nguyễn Thị Thu Trang,trang.nguyenthithu@hust.edu.vn,"Chuyên viên, Văn phòng Trường",Giảng viên,Không
+002.005.00068,6475980948373504,Lê Bá Vui,vui.leba@hust.edu.vn,"Giảng viên, Khoa Kỹ thuật Máy tính",Thạc sĩ,2007
+002.005.00069,5259011091857408,Nguyễn Tiến Thành,thanh.nguyentien2@hust.edu.vn,"Giảng viên, Khoa Khoa học Máy tính",Thạc sĩ,2011
+002.005.00070,6380894197645312,Hoàng Văn Hiệp,hiep.hoangvan@hust.edu.vn,"Phó giám đốc, Trung tâm Máy tính và Thực hành",Tiến sĩ,2011
+002.005.00072,4973519314092032,Phạm Ngọc Hưng,hung.phamngoc1@hust.edu.vn,"Giám đốc Trung tâm, Trung tâm Đổi mới sáng tạo (Innovation Center)",Tiến sĩ,2010
+002.005.00073,6304993736916992,Trần Nguyên Ngọc,ngoc.trannguyen@hust.edu.vn,"Giảng viên, Khoa Kỹ thuật máy tính",Tiến sĩ,2010
+002.005.00074,6586468713627648,Bùi Trọng Tùng,tung.buitrong@hust.edu.vn,"Giảng viên, Khoa Kỹ thuật máy tính",Thạc sĩ,2010
+002.005.00075,4617374451892224,Đỗ Bá Lâm,lam.doba@hust.edu.vn,"Giảng viên, Khoa Khoa học Máy tính",Tiến sĩ,2011
+002.005.00077,5586250354393088,Trần Thị Dung,dung.tranthi@hust.edu.vn,"Cán bộ kỹ thuật, Trung tâm Máy tính",Thạc sĩ,2007
+002.005.00078,5921232570548224,Lê Thị Hoa,hoa.lethi@hust.edu.vn,"Cán bộ kỹ thuật, Trung tâm Máy tính và Thực hành",Thạc sĩ,2014
+002.005.00079,5882781271851008,Trần Quang Đức,duc.tranquang@hust.edu.vn,"Giám đốc, Trung tâm An toàn An ninh Thông tin",Phó Giáo sư,2008
+002.005.00080,5540486068568064,Nguyễn Mạnh Tuấn,tuan.nguyenmanh@hust.edu.vn,"Giảng viên, Khoa Khoa học Máy tính",Thạc sĩ,2007
+002.005.00081,5391430637846528,Nguyễn Duy Hiệp,hiep.nguyenduy@hust.edu.vn,"Giảng viên, Khoa Khoa học Máy tính",Thạc sĩ,2010
+002.005.00085,5250693149491200,Phạm Thị Phương Giang,giang.phamthiphuong@hust.edu.vn,"Cán bộ phục vụ giảng dạy, Bộ môn Hệ thống Thông tin",Thạc sĩ,2011
+002.005.00095,5188642347679744,Trịnh Tuấn Đạt,dat.trinhtuan@hust.edu.vn,,,
+002.005.00096,6662369174355968,Nguyễn Thị Thanh Nga,nga.nguyenthithanh@hust.edu.vn,"Phó Trưởng Văn phòng, Văn phòng Trường",Tiến sĩ,2002
+002.005.00097,5376190416158720,Nguyễn Thị Oanh,oanh.nguyenthi@hust.edu.vn,"Giảng viên, Khoa Khoa học Máy tính",Tiến sĩ,2004
+002.005.00100,6235855567978496,Nguyễn Tuấn Dũng,dung.nguyentuan@hust.edu.vn,"Giảng viên, Bộ môn Khoa học Máy tính",Tiến sĩ,2006
+002.005.00101,4654595175350272,Nguyễn Phi Lê,le.nguyenphi@hust.edu.vn,PGS. TS. GVCC,Phó Giáo sư,2007
+002.005.00102,4903150569914368,Nguyễn Đức Tiến,tien.nguyenduc@hust.edu.vn,"Giảng viên, Khoa Kỹ thuật Máy tính",Thạc sĩ,2007
+002.005.00105,5743274358734848,Ngô Văn Linh,linh.ngovan@hust.edu.vn,"Giảng viên, Khoa Khoa học máy tính",Tiến sĩ,2014
+002.005.00338,6517330544689152,Nguyễn Thị Thu Hương,huong.nguyenthithu@hust.edu.vn,"Giảng viên chính, Bộ môn Khoa học Máy tính",Tiến sĩ,1998
+002.005.00339,5954380591267840,Phạm Đăng Hải,hai.phamdang@hust.edu.vn,"Trưởng khoa, Khoa Khoa học Máy tính",Tiến sĩ,1997
+002.005.00347,5813643102912512,Nguyễn Thị Kim Anh,anh.nguyenthikim@hust.edu.vn,"Phó Giáo sư, Khoa Khoa học Máy tính",Phó Giáo sư,1994
+002.005.00352,6095118079623168,Lê Thanh Hương,huong.lethanh@hust.edu.vn,"Phó Trưởng Khoa, Khoa Khoa học máy tính",Phó Giáo sư,2001
+002.005.00358,6666385975410688,Nguyễn Khanh Văn,van.nguyenkhanh@hust.edu.vn,"Phó Giáo sư, Khoa Khoa học Máy tính",Phó Giáo sư,1992
+002.005.00360,4968596610482176,Nguyễn Thị Hoàng Lan,lan.nguyenthihoang@hust.edu.vn,"Phó giáo sư, Khoa Kỹ thuật máy tính",Phó Giáo sư,1989
+002.005.00363,4687121633771520,Nguyễn Linh Giang,giang.nguyenlinh@hust.edu.vn,"Trưởng Khoa, Khoa Kỹ thuật Máy tính",Phó Giáo sư,1991
+002.005.00369,6099419220934656,Nguyễn Kim Khánh,khanh.nguyenkim@hust.edu.vn,"Giảng viên chính, Khoa Kỹ thuật máy tính",Tiến sĩ,1991
+002.005.00370,6516708982390784,Đặng Văn Chuyết,chuyet.dangvan@hust.edu.vn,"Phó Giáo sư, Khoa Kỹ thuật máy tính",Phó Giáo sư,1984
+002.005.00371,5536469267513344,Trịnh Văn Loan,loan.trinhvan@hust.edu.vn,"Phó Giáo sư, Khoa Kỹ thuật Máy tính",Phó Giáo sư,1988
+002.005.00373,5358282617126912,Lê Tấn Hùng,hung.letan@hust.edu.vn,"Giảng viên chính, Khoa Khoa học Máy tính",Thạc sĩ,1998
+002.005.00375,6515389219471360,Đỗ Văn Uy,uy.dovan@hust.edu.vn,,,
+002.005.00389,5751592301101056,Vũ Đức Vượng,vuong.vuduc@hust.edu.vn,"Giảng viên Chính, Khoa Khoa học máy tính",Thạc sĩ,2000
+002.005.00394,6079877857935360,Nguyễn Hữu Đức,duc.nguyenhuu@hust.edu.vn,"Giám đốc, Trung tâm Công nghệ Dữ liệu và Tính toán",Tiến sĩ,1998
+002.005.00397,5672905614557184,Huỳnh Thị Thanh Bình,binh.huynhthithanh@hust.edu.vn,"Phó Hiệu trưởng, Trường Công nghệ Thông tin và Truyền thông",Giáo sư,1999
+002.013.00012,5250071587192832,Trần Hoàng Hải,hai.tranhoang@hust.edu.vn,"Phó Giám đốc, Trung tâm Mạng thông tin",Tiến sĩ,2004
+002.027.00002,5974324741668864,Dương Thị Thuỳ Mai,mai.duongthithuy@hust.edu.vn,,,
+002.035.00057,5460568806785024,Nguyễn Đức Toàn,toan.nguyenduc1@hust.edu.vn,"Giảng viên, Khoa Kỹ thuật máy tính",Tiến sĩ,2004
+002.035.00062,5524334105853952,Nguyễn Thị Thu Giang,giang.nguyenthithu@hust.edu.vn,,,
+002.035.00072,5184625546625024,Lê Xuân Thành,thanh.lexuan@hust.edu.vn,"Trưởng Văn phòng, Văn phòng Trường",Tiến sĩ,2009
+002.090.70011,4624152447156224,Đào Xuân Việt,viet.daoxuan@hust.edu.vn,,,
+002.2012.0005,4679909175721984,Chu Thị Xuân,xuan.chuthi@hust.edu.vn,,,
+002.2012.0021,4547005707714560,Ban Hà Bằng,bang.banha@hust.edu.vn,Phó Giáo Sư,Phó Giáo sư,2008
+002.2012.0063,6484182523969536,Nguyễn Thanh Hùng,hung.nguyenthanh2@hust.edu.vn,"Giảng viên, Khoa Khoa học Máy tính",Tiến sĩ,2006
+002.2012.0064,5915086271021056,Trịnh Anh Phúc,phuc.trinhanh@hust.edu.vn,"Giảng viên, Bộ môn Khoa học Máy tính",Tiến sĩ,2004
+002.2012.0065,6337298736087040,Trần Vĩnh Đức,duc.tranvinh@hust.edu.vn,"Giảng viên, Bộ môn Khoa học Máy tính",Tiến sĩ,2003
+002.2012.0072,4565903563816960,Nguyễn An Hưng,hung.nguyenan@hust.edu.vn,"Phó Giám đốc Trung tâm, Trung tâm đổi mới sáng tạo",Tiến sĩ,2011
+002.2012.0075,6104379773943808,Phạm Hùng Vượng,vuong.phamhung@hust.edu.vn,,,
+002.2012.0079,4648448875823104,Vũ Văn Thiệu,thieu.vuvan@hust.edu.vn,"Giảng viên, Khoa Khoa học Máy tính",Tiến sĩ,2005
+002.2013.0013,5259954843811840,Nguyễn Thị Lan,lan.nguyenthi1@hust.edu.vn,,,
+002.2013.0016,5939140369580032,Nguyễn Bá Ngọc,ngoc.nguyenba@hust.edu.vn,"Giảng viên, Khoa Khoa học Máy tính",Tiến sĩ,2012
+002.2013.0017,6310525453467648,Nguyễn Đình Thuận,thuan.nguyendinh@hust.edu.vn,"Phó giám đốc Trung tâm, Trung tâm quốc tế Nghiên cứu và phát triển công nghệ định vị sử dụng vệ tinh",Tiến sĩ,2011
+002.2013.0018,6103436021989376,Trịnh Thành Trung,trung.trinhthanh@hust.edu.vn,"Phó Trưởng Văn phòng, Văn phòng Trường",Tiến sĩ,2011
+002.2013.0028,6376593056333824,Phạm Văn Hải,hai.phamvan@hust.edu.vn,"Phó Giáo Sư, Giảng viên cao cấp, Khoa Khoa học máy tính",Phó Giáo sư,2008
+002.2013.0037,5390809075548160,Trần Hải Anh,anh.tranhai@hust.edu.vn,"Phó Trưởng khoa, Khoa Kỹ thuật máy tính",Tiến sĩ,2009
+002.2013.0041,6385854750654464,Đoàn Quảng Trị,tri.doanquang@hust.edu.vn,,,
+002.2014.0012,5180324405313536,Nguyễn Bình Minh,minh.nguyenbinh@hust.edu.vn,"Viện trưởng, Viện Công nghệ số và Kinh tế số (BKFintech)",Phó Giáo sư,2013
+002.2014.0014,6658068033044480,Thân Quang Khoát,khoat.thanquang@hust.edu.vn,"Phó Giáo sư, Khoa Khoa học Máy tính",Phó Giáo sư,2009
+002.2014.0015,4953977951092736,Trần Việt Trung,trung.tranviet@hust.edu.vn,"Giảng viên, Khoa Khoa học máy tính",Tiến sĩ,2009
+002.2014.0016,6478036224442368,Đinh Viết Sang,sang.dinhviet@hust.edu.vn,"Phó giám đốc, Trung tâm Nghiên cứu quốc tế về Trí tuệ nhân tạo",Tiến sĩ,2011
+002.2015.0004,4978479867101184,Dương Thanh Tùng,tung.duongthanh@hust.edu.vn,,,
+002.2015.0020,4969218172780544,Nguyễn Kiêm Hiếu,hieu.nguyenkiem@hust.edu.vn,"Giảng viên, Khoa Khoa học máy tính",Tiến sĩ,2013
+002.2017.0008,6395139530424320,Nguyễn Nhất Hải,hai.nguyennhat@hust.edu.vn,"Giảng viên, Khoa Khoa học Máy tính",Tiến sĩ,2007
+002.2018.0004,6094496517324800,Đặng Tuấn Linh,linh.dangtuan@hust.edu.vn,"Deputy Head, Edtech Center",Tiến sĩ,2012
+002.2020.0010,5753760924041217,Nguyễn Yến Chi,chi.nguyenyen@hust.edu.vn,,,
+002.2020.0014,5075189882683392,Đỗ Công Thuần,thuan.docong@hust.edu.vn,"Giảng viên, Khoa Kỹ thuật máy tính",Tiến sĩ,2014
+002.2020.0015,5421028769529856,Bùi Quốc Trung,trung.buiquoc@hust.edu.vn,"Giảng viên, Khoa Khoa học máy tính",Tiến sĩ,2011
+002.2020.0019,5995679136612352,Trần Nhật Hoá,hoa.trannhat@hust.edu.vn,"Giảng viên, Khoa Khoa học Máy tính",Tiến sĩ,2004
+002.2020.0025,6751253270888449,Trịnh Văn Chiến,chien.trinhvan@hust.edu.vn,"Giảng viên, Khoa Kỹ thuật máy tính",Tiến sĩ,2012
+002.2021.0029,5243715438247937,Đỗ Tiến Dũng,dung.dotien@hust.edu.vn,"Giảng viên, Khoa Kỹ thuật máy tính",Tiến sĩ,2007
+002.2021.0030,5702537768337409,Đoàn Phong Tùng,tung.doanphong@hust.edu.vn,"Giảng viên, Khoa Kỹ thuật máy tính",Tiến sĩ,2021
+002.2022.0020,5409396871921665,Nguyễn Văn Hiên,hien.nguyenvan1@hust.edu.vn,"Cán bộ kỹ thuật, Trung tâm máy tính và Thực hành",Tiến sĩ,2016
+002.2022.0021,5719619037822977,Tống Văn Vạn,van.tongvan@hust.edu.vn,"Giảng viên, Khoa Kỹ thuật máy tính",Tiến sĩ,2021
+002.2022.0026,6219821012221953,Đinh Thị Hà Ly,ly.dinhthiha@hust.edu.vn,"Giảng viên, Khoa Kỹ thuật máy tính",Tiến sĩ,2017
+002.2022.0027,4649039484157953,Ngô Thành Trung,trung.ngothanh@hust.edu.vn,Không xác định,Tiến sĩ,2005
+002.2023.0006,5100005505368065,Trần Văn Đặng,dang.tranvan1@hust.edu.vn,"Giảng viên, Khoa Khoa học máy tính",Tiến sĩ,2022
+002.2023.0040,4980553103179777,Nguyễn Đức Anh,anh.nguyenduc@hust.edu.vn,"Giảng viên, Khoa Khoa học máy tính",Tiến sĩ,2018
+002.2023.0046,5458593566425089,Nguyễn Quốc Khánh,khanh.nguyenquoc@hust.edu.vn,,,
+002.2023.0048,6283240381874177,Nguyễn Duy Tùng,tung.nguyenduy@hust.edu.vn,"Giảng viên Tạo nguồn, Khoa Khoa học máy tính",Giảng viên,Không
+002.2023.0063,4714257060986881,Trần Thế Hùng,hung.tranthe@hust.edu.vn,,,
+002.2024.0027,6289063493500929,Lê Đức Hậu,hau.leduc@hust.edu.vn,"Phó Giáo sư, Khoa Khoa học Máy tính",Phó Giáo sư,2008
+002.2024.0035,6336367873228801,Nguyễn Sơn Tùng,tung.nguyenson@hust.edu.vn,,,
+002.2024.0036,6683789845594113,Lê Hải Nam,nam.lehai@hust.edu.vn,,,
+002.2024.0037,6397435395964929,Trần Đình Kiến Giang,giang.trandinhkien@hust.edu.vn,,,
+002.2024.0038,4793298531123201,Hoàng Việt Dũng,dung.hoangviet@hust.edu.vn,"Giảng viên Tạo nguôn, Khoa Kỹ thuật Máy tính",Thạc sĩ,2026
+002.2024.0051,4635899644084225,Nguyễn Văn Sơn,son.nguyenvan@hust.edu.vn,"Giảng viên, Khoa Khoa học máy tính",Tiến sĩ,2014
+002.2024.0052,4960585829580801,Đàm Quang Tuấn,tuan.damquang@hust.edu.vn,"Giảng viên, Khoa Khoa học máy tính",Tiến sĩ,2016
+002.2024.0054,4521566150852609,Trần Thị Thanh Hà,ha.tranthithanh@hust.edu.vn,,,
+002.2024.0063,5905044574568449,Trần Thị Lan Anh,anh.tranthilan@hust.edu.vn,,,
+002.2024.0064,4921745823760385,Bùi Trọng Đức,duc.buitrong@hust.edu.vn,,,
+002.2024.0065,5614721617100801,Hồ Viết Đức Lương,luong.hovietduc@hust.edu.vn,"Giảng viên Tạo nguồn, Khoa Khoa học Máy tính",Thạc sĩ,2018
+002.2024.0066,6368596603174913,Nguyễn Hoàng Long,long.nguyenhoang@hust.edu.vn,,,
+002.2024.0067,5384412497707009,Mai Xuân Ngọc,ngoc.maixuan@hust.edu.vn,,,
+002.2024.0068,4728021906882561,Phạm Mạnh Tuấn,tuan.phammanh@hust.edu.vn,,,
+002.2024.0069,5088519718436865,Nguyễn Minh Quân,quan.nguyenminh1@hust.edu.vn,,,
+002.2025.0025,4964598042066945,Nguyễn Quốc Tuấn,Tuan.NguyenQuoc@hust.edu.vn,"Giảng viên, Khoa Khoa học Máy tính",Tiến sĩ,2019
+002.2025.0026,5478630784237569,Dương Quang Huy,huy.duongquang@hust.edu.vn,"Giảng viên, Khoa Khoa học Máy tính",Tiến sĩ,2020
+002.2025.0027,6295759594979329,Tạ Duy Hoàng,Hoang.TaDuy@hust.edu.vn,"Giảng viên, Khoa Khoa học Máy tính",Tiến sĩ,2022
+002.2025.0028,6692019325894657,Phạm Quang Hiếu,Hieu.PhamQuang@hust.edu.vn,,,
+002.2025.0048,4990250858315777,Trần Đức Duy,duy.tranduc@hust.edu.vn,,,
+002.2025.0049,5817942058991617,Nguyễn Minh Huyền,huyen.nguyenminh1@hust.edu.vn,,,
+002.2025.0050,4522272563920897,Lê Văn Đồng,Dong.LeVan1@hust.edu.vn,,,
+002.2025.0051,4544229585977345,Dương Hữu Huynh,huynh.duonghuu@hust.edu.vn,,,
+002.2025.0082,5111565671989249,Tưởng Văn Đạt,dat.tuongvan@hust.edu.vn,"Giảng viên, Khoa Kỹ thuật Máy tính",Tiến sĩ,2009
+002.2026.0028,5471057014161409,Bùi Đức Phan Hoàng,hoang.buiducphan@hust.edu.vn,,,
+002.2026.0045,4945924918870017,Phạm Quang Huy,huy.phamquang@hust.edu.vn,,,
+002.2026.0046,5771889760796673,Nông Đức Huy,huy.nongduc@hust.edu.vn,,,
+002.2026.0047,5636887328849921,Trần Đức Thắng,thang.tranduc@hust.edu.vn,,,
+002.2026.0048,5039868822421505,Lê Vũ Minh Tâm,tam.levuminh@hust.edu.vn,,,
+002.2026.0049,4821245105274881,Lê Thị Thảo Vân,van.lethithao@hust.edu.vn,,,
+002.2026.0074,6437929300787201,Nguyễn Thị Trang,trang.nguyenthi1@hust.edu.vn,,,
+2017.04.00003,4513857686994944,Bùi Thị Mai Anh,anh.buithimai@hust.edu.vn,Bùi Thị Mai Anh,Tiến sĩ,2011

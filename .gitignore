@@ -7,6 +7,7 @@ env/
 __pycache__/
 *.py[cod]
 *$py.class
+.pytest_cache
 
 # File cài đặt nặng & bản sao lưu dữ liệu
 Miniconda*
@@ -17,3 +18,7 @@ Miniconda*
 .vscode/
 .idea/
 .DS_Store
+
+# Các file output scripts dùng để chạy thử nghiệm
+output/
+outputs/

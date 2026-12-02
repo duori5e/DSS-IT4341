@@ -19,7 +19,7 @@ DSS-IT4341/
     ├── schemas/          # Pydantic schemas kiểm duyệt dữ liệu API
     ├── crud/             # Xử lý truy vấn cơ sở dữ liệu
     ├── routers/          # Định nghĩa các endpoints REST API
-    └── dss/              # Module thuật toán tối ưu phân công
+    └── ga/               # Thuật toán tối ưu phân công
 ```
 
 ---
@@ -80,17 +80,16 @@ cd backend
   alembic upgrade head
   ```
 
-* **Trường hợp 2: Database đã có sẵn cấu trúc bảng khớp với `models.py`**
-  Đối chiếu cấu trúc bảng hiện tại với `database/models.py`, sau đó đánh dấu mốc baseline để Alembic bắt đầu theo dõi từ phiên bản hiện tại (không tạo lại bảng):
+* **Trường hợp 2: Database đang dùng từ phiên bản trước**
+  Với database đã được Alembic quản lý, cập nhật lên migration mới nhất:
   ```bash
-  alembic stamp head
+  alembic upgrade head
   ```
-  *(Lưu ý: Khi thay đổi cột/bảng trong `database/models.py` về sau, chạy `alembic revision --autogenerate -m "mo ta thay doi"` rồi chạy `alembic upgrade head` để cập nhật schema mà không mất dữ liệu).*
+  Với database tạo thủ công, đối chiếu schema và dùng `alembic stamp <revision>` với phiên bản khớp schema thực tế trước khi chạy `alembic upgrade head`.
 
-* **Nạp dữ liệu mẫu từ Excel vào PostgreSQL:**
-  Sau khi hoàn tất bước migration ở trên, chạy script nạp dữ liệu:
+* **Nạp dữ liệu mẫu vào PostgreSQL.** Script giữ dữ liệu lịch sử từ Excel và nạp lớp, buổi học kỳ `20261` cùng quan hệ giảng viên–học phần từ CSV đã tiền xử lý. Có thể chạy lại để bổ sung dữ liệu mẫu còn thiếu:
   ```bash
-  python database/seed_data.py
+  python -X utf8 database/seed_data.py
   ```
   *(Khi Terminal thông báo `-> Hoàn tất đồng bộ dữ liệu vào PostgreSQL!`, quá trình thiết lập dữ liệu đã hoàn tất).*
 
@@ -102,3 +101,17 @@ uvicorn main:app --reload
 ```
 Khi Terminal hiện dòng `Application startup complete.`, có thể truy cập giao diện kiểm thử API (**Swagger UI**) tại địa chỉ:
 - **Swagger UI:** http://127.0.0.1:8000/docs
+
+### 6. Tích hợp màn hình phân công DSS
+
+1. Gọi `GET /api/dss/scenario-inputs?term=20261` để lấy các lớp, danh sách buổi học và giảng viên đủ điều kiện. `GET /api/classes/?term=20261` dùng cùng dữ liệu và có phân trang.
+2. Gọi `POST /api/dss/runs` để chạy GA. Ví dụ body chạy thử nhanh:
+   ```json
+   {"term":"20261","population_size":6,"max_generations":3}
+   ```
+   Có thể gửi thêm `fixed_assignments` dưới dạng object ánh xạ mã lớp sang mã giảng viên. API trả `202` và `run_id` khi nhận yêu cầu, `422` khi đầu vào không hợp lệ, hoặc `409` kèm `detail.run_id` khi một lượt khác đang chạy.
+3. Gọi `GET /api/dss/runs/{run_id}` định kỳ. Khi `status` là `completed`, dùng `result.assignments` để hiển thị phương án. Khi `status` là `failed`, hiển thị `error`.
+
+`period` là chuỗi tên buổi. Để chỉnh lịch của lớp có nhiều buổi, gửi toàn bộ mảng `sessions` trong `PUT /api/classes/{class_id}`. `day` dùng `2` cho thứ Hai đến `8` cho Chủ nhật, giờ bắt đầu và kết thúc tính bằng phút từ `00:00`, và `weeks` là mảng số tuần. GA dùng lịch PostgreSQL tại thời điểm nhận yêu cầu và tính tải từ số tiết, số tuần và sĩ số tối đa.
+
+Chạy một worker FastAPI khi tích hợp. Backend giữ tối đa 32 lượt chạy gần nhất trong bộ nhớ và xóa chúng khi tiến trình khởi động lại. Mỗi lượt trả về phương án để xem trước. Dữ liệu phân công lịch sử chỉ được nạp từ nguồn seed.
