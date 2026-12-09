@@ -84,6 +84,16 @@ def build_problem(
             role_matrix[class_idx, lecturer_idx] = int(course_roles[lecturer_id])
             classes_by_lecturer[lecturer_idx].append(class_idx)
 
+    candidate_masks = []
+
+    for lecturer_candidates in candidates_by_class:
+        mask = 0
+
+        for lecturer_idx in lecturer_candidates:
+            mask |= 1 << lecturer_idx
+
+        candidate_masks.append(mask)
+
     # Every class must have at least one eligible lecturer.
     if classes_without_candidates:
         details = "\n".join(
@@ -101,6 +111,17 @@ def build_problem(
         classes=classes,
         class_id_to_idx=class_id_to_idx,
     )
+
+    # Build conflict bitmasks for fast conflict checking.
+    conflict_masks: list[int] = []
+
+    for neighbors in conflicts_by_class:
+        mask = 0
+
+        for neighbor_idx in neighbors:
+            mask |= 1 << neighbor_idx
+
+        conflict_masks.append(mask)
 
     # --------------------------------------------------------
     # 4. Build teaching load array
@@ -180,10 +201,12 @@ def build_problem(
         classes=classes,
         lecturers=lecturers,
         candidates_by_class=candidates_by_class,
+        candidate_masks=tuple(candidate_masks),
         classes_by_lecturer=classes_by_lecturer,
         role_matrix=role_matrix,
         conflicts_by_class=conflicts_by_class,
         conflict_matrix=conflict_matrix,
+        conflict_masks=tuple(conflict_masks),
         teaching_loads=teaching_loads,
         fixed_assignments=resolved_fixed_assignments,
     )

@@ -81,6 +81,7 @@ def test_ga_problem_counts():
         role_matrix=np.array([[1]], dtype=np.int8),
         conflicts_by_class=[[]],
         conflict_matrix=np.array([[False]], dtype=np.bool_),
+        conflict_masks=(0,),
         teaching_loads=np.array([3.0], dtype=np.float32),
         fixed_assignments={},
     )

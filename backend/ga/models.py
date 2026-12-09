@@ -150,6 +150,8 @@ class GAProblem:
     # Class index -> eligible lecturer indices (derived from role_matrix != 0)
     candidates_by_class: list[list[int]]
 
+    candidate_masks: tuple[int, ...]
+
     # Lecturer index -> eligible class indices (derived from role_matrix != 0)
     classes_by_lecturer: list[list[int]]
 
@@ -166,6 +168,10 @@ class GAProblem:
 
     # conflict_matrix[class_idx, other_class_idx]
     conflict_matrix: BoolMatrix
+
+    # Class index -> bitmask of conflicting classes.
+    # Bit i is 1 if this class conflicts with class i.
+    conflict_masks: tuple[int, ...]
 
     # --------------------------------------------------------
     # Class attributes

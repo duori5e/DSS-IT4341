@@ -34,7 +34,10 @@ def parse_args() -> argparse.Namespace:
         "--output-dir",
         type=Path,
         default=Path("outputs/ga_run"),
-        help="Directory for assignments.csv, history.csv, and summary.json.",
+        help=(
+            "Directory for assignments.csv, history.csv, "
+            "summary.json, and instrumentation.json."
+        ),
     )
     parser.add_argument("--population-size", type=int, default=100)
     parser.add_argument("--generations", type=int, default=200)
@@ -106,6 +109,15 @@ def write_assignments(path: Path, problem, chromosome) -> None:
             )
 
 
+def write_instrumentation(path: Path, instrumentation) -> dict:
+    data = asdict(instrumentation)
+
+    with path.open("w", encoding="utf-8") as file:
+        json.dump(data, file, ensure_ascii=False, indent=2)
+
+    return data
+
+
 def main() -> int:
     args = parse_args()
     args.output_dir.mkdir(parents=True, exist_ok=True)
@@ -163,6 +175,10 @@ def main() -> int:
     run_seconds = time.perf_counter() - run_started
 
     print("[3/4] Evaluating best solution and writing outputs...", flush=True)
+    instrumentation_data = write_instrumentation(
+        args.output_dir / "instrumentation.json",
+        result.instrumentation,
+    )
     metrics = evaluate_chromosome(
         problem,
         result.best_chromosome,
@@ -202,6 +218,7 @@ def main() -> int:
             "ga_run": run_seconds,
             "total": load_seconds + run_seconds,
         },
+        "instrumentation": instrumentation_data,
     }
     with (args.output_dir / "summary.json").open("w", encoding="utf-8") as file:
         json.dump(summary, file, ensure_ascii=False, indent=2)

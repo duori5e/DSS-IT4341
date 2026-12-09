@@ -1,7 +1,9 @@
 from __future__ import annotations
+import time
 
 import numpy as np
 
+from ga.instrumentation import GAInstrumentation
 from ga.evaluation import validate_chromosome
 from ga.models import Chromosome, GAProblem
 from ga.repair import repair_chromosome
@@ -23,6 +25,7 @@ def mutate_chromosome(
     mutation_rate: float = 0.01,
     rng: np.random.Generator | None = None,
     max_backtracks: int = 10_000,
+    instrumentation: GAInstrumentation | None = None,
 ) -> Chromosome:
     """Mutate genes independently, then repair any timetable conflicts.
 
@@ -37,47 +40,73 @@ def mutate_chromosome(
     if max_backtracks <= 0:
         raise ValueError("max_backtracks must be positive")
 
-    _validate_parent(problem, chromosome)
+    # Bỏ validate vì chromosome đã được validate trước khi gọi hàm mutate_chromosome
+    # _validate_parent(problem, chromosome)
 
     if rng is None:
         rng = np.random.default_rng()
 
     mutated = _clone_as_offspring(chromosome)
-    fixed_class_indices = set(problem.fixed_assignments)
 
     for class_idx in range(problem.number_of_classes):
-        if class_idx in fixed_class_indices:
+        if class_idx in problem.fixed_assignments:
             continue
         if rng.random() >= mutation_rate:
             continue
 
-        current_lecturer = int(mutated.genes[class_idx])
-        alternatives = [
-            int(lecturer_idx)
-            for lecturer_idx in problem.candidates_by_class[class_idx]
-            if int(lecturer_idx) != current_lecturer
-        ]
+        if instrumentation is not None:
+            instrumentation.mutation_gene_trials += 1
 
-        # A class with only one eligible lecturer cannot be mutated.
-        if not alternatives:
+        current_lecturer = int(mutated.genes[class_idx])
+        candidates = problem.candidates_by_class[class_idx]
+        candidate_count = len(candidates)
+
+        if candidate_count <= 1:
+            if instrumentation is not None:
+                instrumentation.mutation_gene_without_alternative += 1
             continue
 
-        selected_idx = int(rng.integers(len(alternatives)))
-        mutated.genes[class_idx] = alternatives[selected_idx]
+        current_position = candidates.index(current_lecturer)
+
+        selected_position = int(rng.integers(candidate_count - 1))
+
+        if selected_position >= current_position:
+            selected_position += 1
+
+        mutated.genes[class_idx] = candidates[selected_position]
+
+        if instrumentation is not None:
+            instrumentation.mutation_gene_changes += 1
 
     # No gene changed: return a clone with fitness invalidated.
     if np.array_equal(mutated.genes, chromosome.genes):
+        if instrumentation is not None:
+            instrumentation.mutation_noop_chromosomes += 1
         return mutated
 
-    if repair_chromosome(
-        problem,
-        mutated,
-        rng=rng,
-        max_backtracks=max_backtracks,
-    ) and validate_chromosome(problem, mutated):
+    start_time = time.perf_counter()
+    if instrumentation is not None:
+        instrumentation.mutation_repair_calls += 1
+
+    try:
+        success = repair_chromosome(
+            problem,
+            mutated,
+            rng=rng,
+            max_backtracks=max_backtracks,
+            instrumentation=instrumentation,
+        ) and validate_chromosome(problem, mutated)
+    finally:
+        if instrumentation is not None:
+            instrumentation.mutation_repair_time += time.perf_counter() - start_time
+
+    if success:
         return mutated
 
     # Preserve feasibility and avoid modifying the input on repair failure.
+    if instrumentation is not None:
+        instrumentation.mutation_fallbacks += 1
+
     return _clone_as_offspring(chromosome)
 
 
@@ -87,6 +116,7 @@ def mutate_population(
     mutation_rate: float = 0.01,
     rng: np.random.Generator | None = None,
     max_backtracks: int = 10_000,
+    instrumentation: GAInstrumentation | None = None,
 ) -> list[Chromosome]:
     """Apply per-gene mutation independently to every chromosome.
 
@@ -109,6 +139,7 @@ def mutate_population(
             mutation_rate=mutation_rate,
             rng=rng,
             max_backtracks=max_backtracks,
+            instrumentation=instrumentation,
         )
         for chromosome in population
     ]

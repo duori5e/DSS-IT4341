@@ -2,9 +2,10 @@ from __future__ import annotations
 
 from dataclasses import dataclass
 from math import isfinite
-
+import time
 import numpy as np
 
+from ga.instrumentation import GAInstrumentation
 from ga.crossover import crossover_population
 from ga.evaluation import (
     DEFAULT_BALANCE_WEIGHT,
@@ -84,6 +85,7 @@ class GAResult:
     generations_run: int
     history: tuple[GenerationStats, ...]
     stop_reason: str
+    instrumentation: GAInstrumentation
 
 
 def _clone_chromosome(chromosome: Chromosome) -> Chromosome:
@@ -94,7 +96,9 @@ def _evaluate_population(
     problem: GAProblem,
     population: list[Chromosome],
     config: GAConfig,
+    instrumentation: GAInstrumentation | None = None,
 ) -> None:
+    started_at = time.perf_counter()
     for chromosome in population:
         evaluate_chromosome(
             problem,
@@ -102,6 +106,9 @@ def _evaluate_population(
             role_weight=config.role_weight,
             balance_weight=config.balance_weight,
         )
+
+    if instrumentation is not None:
+        instrumentation.evaluation_time += time.perf_counter() - started_at
 
 
 def _validate_feasibility(problem: GAProblem, population: list[Chromosome]) -> None:
@@ -147,18 +154,24 @@ def _generation_stats(
 
 def run_ga(problem: GAProblem, config: GAConfig | None = None) -> GAResult:
     """Run the configured GA and return the best feasible assignment found."""
+    instrumentation = GAInstrumentation()
+    total_started_at = time.perf_counter()
     if config is None:
         config = GAConfig()
 
     rng = np.random.default_rng(config.random_seed)
 
+    started_at = time.perf_counter()
     population = initialize_population(
         problem,
         population_size=config.population_size,
         rng=rng,
+        instrumentation=instrumentation,
     )
-    _validate_feasibility(problem, population)
-    _evaluate_population(problem, population, config)
+
+    instrumentation.initialization_time += time.perf_counter() - started_at
+    # _validate_feasibility(problem, population) sẽ validate trong _validate_evaluated_population
+    _evaluate_population(problem, population, config, instrumentation)
     _validate_evaluated_population(problem, population)
 
     history: list[GenerationStats] = [_generation_stats(population, generation=0)]
@@ -169,18 +182,21 @@ def run_ga(problem: GAProblem, config: GAConfig | None = None) -> GAResult:
     last_improvement_generation = 0
 
     if config.target_fitness is not None and best_fitness >= config.target_fitness:
+        instrumentation.total_time = time.perf_counter() - total_started_at
         return GAResult(
             best_chromosome=_clone_chromosome(best_chromosome),
             best_fitness=best_fitness,
             generations_run=0,
             history=tuple(history),
             stop_reason="target_fitness",
+            instrumentation=instrumentation,
         )
 
     generations_run = 0
     stop_reason = "max_generations"
 
     for generation in range(1, config.max_generations + 1):
+        started_at = time.perf_counter()
         elites = select_elites(population, config.elite_count)
         parent_count = config.population_size - config.elite_count
         parents = select_parents(
@@ -189,23 +205,33 @@ def run_ga(problem: GAProblem, config: GAConfig | None = None) -> GAResult:
             tournament_size=config.tournament_size,
             rng=rng,
         )
+        instrumentation.selection_time += time.perf_counter() - started_at
+
+        started_at = time.perf_counter()
         offspring = crossover_population(
             problem,
             parents,
             crossover_rate=config.crossover_rate,
             rng=rng,
             max_backtracks=config.max_backtracks,
+            instrumentation=instrumentation,
         )
+
+        instrumentation.crossover_time += time.perf_counter() - started_at
+
+        started_at = time.perf_counter()
         offspring = mutate_population(
             problem,
             offspring,
             mutation_rate=config.mutation_rate,
             rng=rng,
             max_backtracks=config.max_backtracks,
+            instrumentation=instrumentation,
         )
+        instrumentation.mutation_time += time.perf_counter() - started_at
 
         _validate_feasibility(problem, offspring)
-        _evaluate_population(problem, offspring, config)
+        _evaluate_population(problem, offspring, config, instrumentation)
         _validate_evaluated_population(problem, offspring)
 
         population = elites + offspring
@@ -245,10 +271,12 @@ def run_ga(problem: GAProblem, config: GAConfig | None = None) -> GAResult:
             stop_reason = "patience"
             break
 
+    instrumentation.total_time = time.perf_counter() - total_started_at
     return GAResult(
         best_chromosome=_clone_chromosome(best_chromosome),
         best_fitness=best_fitness,
         generations_run=generations_run,
         history=tuple(history),
         stop_reason=stop_reason,
+        instrumentation=instrumentation,
     )
