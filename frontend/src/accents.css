@@ -1,0 +1,68 @@
+/* Lớp màu nhấn dùng chung cho mọi trang. Import sau cùng để ghi đè style gốc. */
+:root{
+  --teal:#0f8490;--teal-soft:#eaf6f7;
+  --blue:#2f6fd6;--blue-soft:#edf3fd;
+  --violet:#7457d1;--violet-soft:#f3f0fc;
+  --amber:#c27c0e;--amber-soft:#fdf5e7;
+  --rose:#c94b58;--rose-soft:#fdf0f1;
+  --green:#1f9d6b;--green-soft:#eaf7f1;
+}
+
+/* Sidebar: thanh chỉ báo bên trái cho mục đang chọn */
+.nav-item{position:relative}
+.nav-item.active::before{content:"";position:absolute;left:-15px;top:9px;bottom:9px;width:3px;border-radius:0 3px 3px 0;background:linear-gradient(var(--teal),var(--blue))}
+.brand-mark{background:linear-gradient(135deg,#155e75,var(--blue))}
+
+/* Thẻ tính năng ở trang Tổng quan: mỗi thẻ một màu */
+.feature-card:nth-child(4n+1) .feature-icon{background:var(--teal-soft);color:var(--teal)}
+.feature-card:nth-child(4n+2) .feature-icon{background:var(--blue-soft);color:var(--blue)}
+.feature-card:nth-child(4n+3) .feature-icon{background:var(--amber-soft);color:var(--amber)}
+.feature-card:nth-child(4n+4) .feature-icon{background:var(--violet-soft);color:var(--violet)}
+
+/* Thẻ tóm tắt (Lớp học, Giảng viên, Môn học, Kịch bản DSS) */
+.classes-summary>.summary-item,.catalog-summary>div,.scenario-summary>div{--accent:var(--teal);--soft:var(--teal-soft);position:relative;overflow:hidden;border-top:3px solid var(--accent);background:linear-gradient(180deg,var(--soft),#fff 70%)}
+.classes-summary>.summary-item:nth-child(2),.catalog-summary>div:nth-child(2),.scenario-summary>div:nth-child(2){--accent:var(--blue);--soft:var(--blue-soft)}
+.classes-summary>.summary-item:nth-child(3),.scenario-summary>div:nth-child(4){--accent:var(--violet);--soft:var(--violet-soft)}
+.scenario-summary>div.warn{--accent:var(--rose);--soft:var(--rose-soft);border-color:#f1d8d9;border-top-color:var(--rose)}
+.scenario-summary>div:nth-child(3):not(.warn){--accent:var(--green);--soft:var(--green-soft)}
+.classes-summary>.summary-item strong,.catalog-summary>div strong,.scenario-summary>div strong{color:var(--accent)}
+
+/* Chỉ số kết quả GA */
+.scenario-metrics>div{--accent:var(--teal);--soft:var(--teal-soft);background:var(--soft);border-color:transparent;border-left:3px solid var(--accent)}
+.scenario-metrics>div:nth-child(2){--accent:var(--violet);--soft:var(--violet-soft)}
+.scenario-metrics>div:nth-child(3){--accent:var(--green);--soft:var(--green-soft)}
+.scenario-metrics>div:nth-child(4){--accent:var(--amber);--soft:var(--amber-soft)}
+.scenario-metrics strong{color:var(--accent)}
+
+/* Nút chính & tab */
+.scenario-primary{background:linear-gradient(135deg,#155e75,var(--blue));box-shadow:0 6px 14px #2f6fd630}
+.scenario-primary:hover{background:linear-gradient(135deg,#124f63,#285fbb)}
+.scenario-tabs button.active{background:var(--blue-soft);color:var(--blue)}
+
+/* Thanh tải giảng theo mức */
+.scenario-bar i{background:var(--teal)}
+.scenario-bar i.mid{background:var(--amber)}
+.scenario-bar i.high{background:var(--rose)}
+.scenario-legend{display:flex;gap:14px;font-size:11px;color:#8b9caa;padding:0 24px 14px}
+.scenario-legend span{display:inline-flex;align-items:center;gap:6px}
+.scenario-legend i{width:10px;height:10px;border-radius:3px;background:var(--teal)}
+.scenario-legend i.mid{background:var(--amber)}.scenario-legend i.high{background:var(--rose)}
+
+/* Badge vai trò & nguồn phân công */
+.scenario-badge.tone-0{background:var(--teal-soft);color:var(--teal)}
+.scenario-badge.tone-1{background:var(--blue-soft);color:var(--blue)}
+.scenario-badge.tone-2{background:var(--violet-soft);color:var(--violet)}
+.scenario-badge.tone-3{background:var(--amber-soft);color:var(--amber)}
+.scenario-badge.tone-4{background:var(--green-soft);color:var(--green)}
+.scenario-badge.fixed{background:var(--amber-soft);color:var(--amber)}
+.scenario-fixed-row{background:#fffaf0}
+.scenario-fixed-row .scenario-select{border-color:#f0d29c;background:#fffdf8}
+
+/* Mã lớp / mã GV nổi hơn */
+.catalog-table .catalog-code{color:var(--blue)}
+
+/* Logo HUST + SoICT ở sidebar */
+.brand-logos{display:flex;align-items:center;gap:7px;flex:none}
+.brand-hust{height:42px;width:auto;display:block}
+.brand-soict{height:36px;width:36px;display:block;border-radius:50%}
+.brand .brand-name{font-size:16px}

@@ -22,3 +22,8 @@ Miniconda*
 # Các file output scripts dùng để chạy thử nghiệm
 output/
 outputs/
+
+# Dependency và file build của frontend
+/frontend/node_modules/
+/frontend/dist/
+/frontend/*.tsbuildinfo

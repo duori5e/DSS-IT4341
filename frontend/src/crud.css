@@ -1,0 +1,62 @@
+.crud-backdrop{position:fixed;inset:0;z-index:60;background:#142d4266;display:flex;align-items:flex-start;justify-content:center;padding:6vh 16px;overflow-y:auto}
+.crud-modal{width:min(560px,100%);background:#fff;border-radius:16px;box-shadow:0 30px 60px #0f2a3d33;display:flex;flex-direction:column;max-height:88vh}
+.crud-modal.wide{width:min(860px,100%)}
+.crud-modal-head{padding:24px 26px 18px;border-bottom:1px solid #edf1f3;display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
+.crud-modal-head span{font-size:10px;font-weight:700;letter-spacing:.15em;color:#1c8490}
+.crud-modal-head h2{font-size:21px;letter-spacing:-.03em;margin:7px 0 0;color:#183a50}
+.crud-modal-head button{width:34px;height:34px;flex:none;border:1px solid #e3e9ed;border-radius:8px;background:#fff;color:#758998;font-size:22px;line-height:1;cursor:pointer}
+.crud-modal-body{padding:20px 26px;overflow-y:auto;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px 16px}
+.crud-modal-foot{padding:16px 26px;border-top:1px solid #edf1f3;display:flex;justify-content:flex-end;gap:10px}
+
+.crud-field{display:flex;flex-direction:column;gap:6px;min-width:0}
+.crud-field.span-2,.crud-span-2{grid-column:1/-1}
+.crud-field>span{font-size:12px;font-weight:700;color:#4d6577}.crud-field>span b{color:#c94b58}
+.crud-field small{font-size:11px;color:#9aa8b4;line-height:1.4}
+.crud-field input,.crud-field select,.crud-field textarea,.crud-input{width:100%;height:40px;padding:0 12px;border:1px solid #dfe7ed;border-radius:8px;background:#fff;color:#2b4a5e;font:inherit;font-size:13px;outline:none}
+.crud-field textarea{height:72px;padding:10px 12px;resize:vertical}
+.crud-field input:focus,.crud-field select:focus,.crud-field textarea:focus,.crud-input:focus{border-color:#63a4b0;box-shadow:0 0 0 3px #dff1f3}
+.crud-field input:disabled{background:#f5f7f8;color:#8b9ba8}
+
+.crud-btn{height:40px;padding:0 16px;border:1px solid #d7e5e9;border-radius:8px;background:#fff;color:#2f6577;font-size:13px;font-weight:700;cursor:pointer;white-space:nowrap;display:inline-flex;align-items:center;gap:6px}
+.crud-btn:hover{background:#f2f8f9}.crud-btn:disabled{opacity:.5;cursor:default}
+.crud-btn.primary{border:0;color:#fff;background:linear-gradient(135deg,#155e75,#2f6fd6)}
+.crud-btn.primary:hover{background:linear-gradient(135deg,#124f63,#285fbb)}
+.crud-btn.danger{border:0;color:#fff;background:#c94b58}.crud-btn.danger:hover{background:#b23f4b}
+.crud-btn.small{height:32px;padding:0 11px;font-size:12px}
+
+.crud-head-actions{display:flex;gap:8px;flex-wrap:wrap}
+.crud-row-actions{display:inline-flex;gap:6px}
+.crud-icon-btn{width:30px;height:30px;display:grid;place-items:center;border:1px solid #dce8ea;border-radius:7px;background:#fff;color:#2f6fd6;cursor:pointer}
+.crud-icon-btn:hover{background:#edf3fd}.crud-icon-btn.danger{color:#c94b58}.crud-icon-btn.danger:hover{background:#fdf0f1;border-color:#f1d8d9}
+.crud-icon-btn:disabled{opacity:.4;cursor:default}
+
+.crud-error{grid-column:1/-1;padding:11px 14px;border:1px solid #f1d8d9;border-radius:9px;background:#fff5f5;color:#a6414d;font-size:12px;line-height:1.5}
+.crud-confirm-text{grid-column:1/-1;margin:0;font-size:14px;line-height:1.6;color:#3a5262}
+.crud-section-title{grid-column:1/-1;display:flex;align-items:center;justify-content:space-between;margin-top:6px;padding-top:14px;border-top:1px dashed #e3eaee}
+.crud-section-title h3{margin:0;font-size:14px;color:#183a50}
+.crud-hint{grid-column:1/-1;margin:0;font-size:12px;color:#8b9caa;line-height:1.5}
+
+.crud-sessions{grid-column:1/-1;display:flex;flex-direction:column;gap:10px}
+.crud-session{display:grid;grid-template-columns:70px 92px 92px 1.4fr 70px 90px 1fr 30px;gap:8px;align-items:end;padding:12px;border:1px solid #e8eef1;border-radius:10px;background:#fafcfd}
+.crud-session label{display:flex;flex-direction:column;gap:4px;font-size:10px;font-weight:700;color:#8193a1;letter-spacing:.02em;min-width:0}
+.crud-session input,.crud-session select{height:34px;padding:0 8px;border:1px solid #dfe7ed;border-radius:7px;background:#fff;font:inherit;font-size:12px;color:#2b4a5e;outline:none;width:100%}
+.crud-session input:focus,.crud-session select:focus{border-color:#63a4b0}
+
+.crud-toast{position:fixed;right:24px;bottom:24px;z-index:70;background:#183a50;color:#fff;padding:13px 18px;border-radius:10px;font-size:13px;box-shadow:0 12px 30px #0f2a3d40;animation:crud-in .2s ease-out}
+@keyframes crud-in{from{transform:translateY(8px);opacity:0}}
+
+/* Danh sách môn có thể dạy trong hồ sơ giảng viên */
+.crud-competency{margin:22px 30px 30px}
+.crud-competency-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}
+.crud-competency-head h3{margin:0;font-size:14px;color:#183a50}
+.crud-competency ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+.crud-competency li{display:grid;grid-template-columns:1fr 118px 30px;gap:8px;align-items:center;padding:10px 12px;border:1px solid #e8eef1;border-radius:10px}
+.crud-competency li strong{display:block;font-size:12px;color:#2f6fd6}.crud-competency li small{display:block;font-size:11px;color:#8b9caa;margin-top:2px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.crud-competency select{height:32px;border:1px solid #dfe7ed;border-radius:7px;font:inherit;font-size:12px;color:#2b4a5e;padding:0 6px;background:#fff}
+.crud-competency-add{display:grid;grid-template-columns:1fr 118px auto;gap:8px;margin-top:12px}
+.crud-competency-add input,.crud-competency-add select{height:34px;border:1px solid #dfe7ed;border-radius:7px;font:inherit;font-size:12px;padding:0 8px;min-width:0}
+.crud-competency .crud-error{margin-top:10px}
+.crud-muted{font-size:12px;color:#9aa8b4;margin:0}
+
+@media(max-width:760px){.crud-session{grid-template-columns:repeat(3,minmax(0,1fr))}.crud-session .crud-icon-btn{justify-self:end}}
+@media(max-width:560px){.crud-modal-body{grid-template-columns:1fr}.crud-modal-head,.crud-modal-body,.crud-modal-foot{padding-left:18px;padding-right:18px}.crud-competency{margin:20px 22px}}

@@ -3,6 +3,7 @@ from fastapi import APIRouter, Depends, HTTPException, Query, status
 from sqlalchemy.orm import Session
 
 from database.connection import get_db
+from crud.dependencies import blocked_message, lecturer_blockers
 from crud import lecturer as crud_lecturer
 from schemas.lecturer import LecturerCreate, LecturerUpdate, LecturerResponse
 
@@ -11,7 +12,7 @@ router = APIRouter()
 @router.get("/", response_model=List[LecturerResponse])
 def read_lecturers(
     skip: int = Query(0, ge=0),
-    limit: int = Query(100, ge=1, le=500),
+    limit: int = Query(100, ge=1, le=5000),
     db: Session = Depends(get_db),
 ):
     return crud_lecturer.get_lecturers(db, skip=skip, limit=limit)
@@ -41,4 +42,6 @@ def delete_lecturer(lecturer_id: str, db: Session = Depends(get_db)):
     db_lecturer = crud_lecturer.get_lecturer(db, lecturer_id=lecturer_id)
     if not db_lecturer:
         raise HTTPException(status_code=404, detail=f"Không tìm thấy giảng viên '{lecturer_id}'")
+    if reasons := lecturer_blockers(db, lecturer_id):
+        raise HTTPException(status_code=409, detail=blocked_message(f"giảng viên '{lecturer_id}'", reasons))
     crud_lecturer.delete_lecturer(db, db_lecturer=db_lecturer)
