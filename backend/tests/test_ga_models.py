@@ -77,6 +77,7 @@ def test_ga_problem_counts():
         classes={},
         lecturers={},
         candidates_by_class=[[0]],
+        candidate_masks=(1,),
         classes_by_lecturer=[[0]],
         role_matrix=np.array([[1]], dtype=np.int8),
         conflicts_by_class=[[]],
